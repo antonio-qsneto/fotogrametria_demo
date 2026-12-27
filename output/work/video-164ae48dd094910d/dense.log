@@ -1,0 +1,37 @@
+DensifyPointCloud --input-file /output/work/video-164ae48dd094910d/07-dense/scene.mvs --output-file /output/work/video-164ae48dd094910d/07-dense/dense.mvs --working-folder /output/work/video-164ae48dd094910d/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+18:39:13 [App     ] OpenMVS x64 v2.3.0
+18:39:13 [App     ] Build date: Dec 27 2026, 18:05:13
+18:39:13 [App     ] CPU: Intel(R) Celeron(R) 6305 @ 1.80GHz (2 cores)
+18:39:13 [App     ] RAM: 7.48GB Physical Memory 8.80GB Virtual Memory
+18:39:13 [App     ] OS: Linux 7.3.9-1-MANJARO (x86_64)
+18:39:13 [App     ] Disk: 183.85GB (223.79GB) space
+18:39:13 [App     ] SSE & AVX compatible CPU & OS detected
+18:39:13 [App     ] Command line: DensifyPointCloud --input-file /output/work/video-164ae48dd094910d/07-dense/scene.mvs --output-file /output/work/video-164ae48dd094910d/07-dense/dense.mvs --working-folder /output/work/video-164ae48dd094910d/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+18:39:13 [App     ] Camera model loaded: platform 0; camera  0; f 2.250x2.250; poses 8
+18:39:13 [App     ] Scene loaded from interface format (1ms):
+	8 images (8 calibrated) with a total of 6.98 MPixels (0.87 MPixels/image)
+	565 points, 0 vertices, 0 faces
+18:39:13 [App     ] The camera directions mean is unbalanced; the scene will be considered unbounded (no ROI)
+18:39:13 [App     ] Point-cloud composed of 565 points with:
+ - visibility info (2441 views - 4.32 views/point):
+	        0 points with 1- views (0.00%)
+	        6 points with 2  views (1.06%)
+	      200 points with 3  views (35.40%)
+	      359 points with 4+ views (63.54%)
+	2 min / 4.32035 mean (1.44823 std) / 9 max
+18:39:14 [App     ] Preparing images for dense reconstruction completed: 8 images (157ms)
+18:39:14 [App     ] Selecting images for dense reconstruction completed: 8 images (2ms)
+Estimated depth-maps 1 (12.50%, 3s, ETA 26s)...Estimated depth-maps 2 (25.00%, 8s, ETA 26s)...Estimated depth-maps 3 (37.50%, 11s, ETA 19s)...Estimated depth-maps 4 (50.00%, 18s, ETA 18s)...Estimated depth-maps 5 (62.50%, 21s, ETA 13s)...Estimated depth-maps 6 (75.00%, 32s, ETA 10s)...Estimated depth-maps 7 (87.50%, 41s, ETA 5s)... Estimated depth-maps 8 (100.00%, 47s, ETA 0ms)...Estimated depth-maps 8 (100%, 47s575ms)          
+Geometric-consistent estimated depth-maps 1 (12.50%, 1s, ETA 8s)...Geometric-consistent estimated depth-maps 2 (25.00%, 2s, ETA 8s)...Geometric-consistent estimated depth-maps 3 (37.50%, 3s, ETA 5s)...Geometric-consistent estimated depth-maps 4 (50.00%, 4s, ETA 4s)...Geometric-consistent estimated depth-maps 5 (62.50%, 5s, ETA 3s)...Geometric-consistent estimated depth-maps 6 (75.00%, 6s, ETA 2s)...Geometric-consistent estimated depth-maps 7 (87.50%, 8s, ETA 1s)...Geometric-consistent estimated depth-maps 8 (100.00%, 9s, ETA 0ms)...Geometric-consistent estimated depth-maps 8 (100%, 9s488ms)          
+Filtered depth-maps 1 (12.50%, 443ms, ETA 3s)...Filtered depth-maps 8 (100%, 538ms)             
+Fused depth-maps 6 (75.00%, 106ms, ETA 35ms)...Fused depth-maps 8 (100%, 112ms)               
+18:40:11 [App     ] Depth-maps fused and filtered: 8 depth-maps, 199418 depths, 47255 points (24%%) (145ms)
+18:40:11 [App     ] Densifying point-cloud completed: 47255 points (57s926ms)
+18:40:11 [App     ] Point-cloud 'dense.ply' saved: 47255 points (10ms)
+18:40:12 [App     ] Scene saved (259ms):
+	8 images (8 calibrated)
+	47255 points, 0 vertices, 0 faces
+18:40:12 [App     ] MEMORYINFO: {
+18:40:12 [App     ] 	VmPeak:	  574616 kB
+18:40:12 [App     ] 	VmSize:	  560700 kB
+18:40:12 [App     ] } ENDINFO

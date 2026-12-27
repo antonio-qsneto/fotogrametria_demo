@@ -1,0 +1,24 @@
+colmap image_undistorter --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --input_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/04-sparse/selected --output_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output_type COLMAP --max_image_size 1280
+
+==============================================================================
+Reading reconstruction
+==============================================================================
+
+ => Reconstruction with 8 images and 562 points
+
+==============================================================================
+Image undistortion
+==============================================================================
+
+Undistorting image [1/8]
+Undistorting image [2/8]
+Undistorting image [3/8]
+Undistorting image [4/8]
+Undistorting image [5/8]
+Undistorting image [6/8]
+Undistorting image [7/8]
+Undistorting image [8/8]
+Writing reconstruction...
+Writing configuration...
+Writing scripts...
+Elapsed time: 0.022 [minutes]

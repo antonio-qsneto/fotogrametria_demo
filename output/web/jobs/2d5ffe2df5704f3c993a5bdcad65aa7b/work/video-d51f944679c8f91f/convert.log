@@ -1,0 +1,19 @@
+InterfaceCOLMAP --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene/scene.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene --image-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/images --max-threads 2
+19:23:42 [App     ] OpenMVS x64 v2.3.0
+19:23:42 [App     ] Build date: Dec 27 2026, 18:05:13
+19:23:42 [App     ] CPU: Intel(R) Celeron(R) 6305 @ 1.80GHz (2 cores)
+19:23:42 [App     ] RAM: 7.48GB Physical Memory 8.80GB Virtual Memory
+19:23:42 [App     ] OS: Linux 7.3.9-1-MANJARO (x86_64)
+19:23:42 [App     ] Disk: 183.17GB (223.79GB) space
+19:23:42 [App     ] SSE & AVX compatible CPU & OS detected
+19:23:42 [App     ] Command line: InterfaceCOLMAP --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene/scene.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene --image-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/images --max-threads 2
+19:23:42 [App     ] Reading cameras: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/sparse/cameras.bin
+19:23:42 [App     ] Reading images: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/sparse/images.bin
+19:23:42 [App     ] Reading points: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/sparse/points3D.bin
+19:23:42 [App     ] Reading patch-match configuration: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/stereo/patch-match.cfg
+19:23:42 [App     ] Reading depth-maps/normal-maps: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/stereo/depth_maps/ and /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/stereo/normal_maps/
+19:23:42 [App     ] Exported data: 8 images, 562 points (5ms)
+19:23:42 [App     ] MEMORYINFO: {
+19:23:42 [App     ] 	VmPeak:	  201632 kB
+19:23:42 [App     ] 	VmSize:	  201548 kB
+19:23:42 [App     ] } ENDINFO

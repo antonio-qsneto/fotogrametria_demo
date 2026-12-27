@@ -1,0 +1,38 @@
+2026-12-27 19:22:50,218 INFO Entrada: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/video.mp4. Intermediários: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f.
+2026-12-27 19:22:50,971 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 19:22:50,972 INFO [1/7] Extrair e filtrar imagens.
+2026-12-27 19:22:51,048 INFO Vídeo a 29.97 fps. Amostragem prevista de 2.00 fps.
+2026-12-27 19:22:53,728 INFO 20 candidatos avaliados, 20 quadros aceitos.
+2026-12-27 19:22:54,241 INFO 24 quadros aceitos de 24. Descartados 0 por borrão e 0 por similaridade.
+2026-12-27 19:22:54,296 INFO [1/7] Tempo da etapa: 3.3 s.
+2026-12-27 19:22:54,296 INFO [2/7] Extrair SIFT em CPU.
+2026-12-27 19:22:54,296 INFO colmap feature_extractor --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/02-sift/database.db --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+2026-12-27 19:22:54,957 INFO [2/7] Tempo da etapa: 0.7 s.
+2026-12-27 19:22:54,957 WARNING Execução interrompida. Repita o comando para retomar.
+2026-12-27 19:22:54,957 INFO Tempo total desta execução: 4.7 s.
+2026-12-27 19:22:55,808 INFO Entrada: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/video.mp4. Intermediários: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f.
+2026-12-27 19:22:56,382 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 19:22:56,456 INFO [1/7] Extrair e filtrar imagens. Checkpoint recuperado.
+2026-12-27 19:22:56,457 INFO [2/7] Extrair SIFT em CPU.
+2026-12-27 19:22:56,458 INFO colmap feature_extractor --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/02-sift/database.db --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+2026-12-27 19:23:21,839 INFO [2/7] Tempo da etapa: 25.4 s.
+2026-12-27 19:23:21,839 INFO [3/7] Encontrar correspondências.
+2026-12-27 19:23:21,853 INFO Modo de correspondência: exhaustive.
+2026-12-27 19:23:21,853 INFO colmap exhaustive_matcher --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/03-matches/database.db --SiftMatching.use_gpu 0 --SiftMatching.num_threads 2 --SiftMatching.max_num_matches 4096 --ExhaustiveMatching.block_size 24
+2026-12-27 19:23:39,139 INFO 61 pares com pelo menos 15 correspondências verificadas.
+2026-12-27 19:23:39,140 INFO [3/7] Tempo da etapa: 17.3 s.
+2026-12-27 19:23:39,141 INFO [4/7] Reconstruir modelo esparso.
+2026-12-27 19:23:39,141 INFO colmap mapper --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/03-matches/database.db --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --output_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/04-sparse --Mapper.num_threads 2 --Mapper.min_model_size 5 --Mapper.max_num_models 5
+2026-12-27 19:23:40,821 INFO Modelo 0 selecionado com 8/24 câmeras e 562 pontos esparsos.
+2026-12-27 19:23:40,822 INFO [4/7] Tempo da etapa: 1.7 s.
+2026-12-27 19:23:40,822 INFO [5/7] Corrigir distorção das imagens.
+2026-12-27 19:23:40,822 INFO colmap image_undistorter --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --input_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/04-sparse/selected --output_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output_type COLMAP --max_image_size 1280
+2026-12-27 19:23:42,226 INFO [5/7] Tempo da etapa: 1.4 s.
+2026-12-27 19:23:42,226 INFO [6/7] Converter modelo para OpenMVS.
+2026-12-27 19:23:42,227 INFO InterfaceCOLMAP --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene/scene.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene --image-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/images --max-threads 2
+2026-12-27 19:23:42,370 INFO [6/7] Tempo da etapa: 0.1 s.
+2026-12-27 19:23:42,370 INFO [7/7] Densificar e estimar cores.
+2026-12-27 19:23:42,370 INFO DensifyPointCloud --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense/scene.mvs --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense/dense.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+2026-12-27 19:24:12,231 INFO [7/7] Tempo da etapa: 29.9 s.
+2026-12-27 19:24:12,235 INFO Nuvem densa colorida: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/results/video-d51f944679c8f91f.ply (44239 vértices).
+2026-12-27 19:24:12,235 INFO Tempo total desta execução: 76.4 s.

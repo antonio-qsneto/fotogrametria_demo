@@ -1,0 +1,18 @@
+18:45:09 [App     ] OpenMVS x64 v2.3.0
+18:45:09 [App     ] Build date: Dec 27 2026, 18:05:13
+18:45:09 [App     ] CPU: Intel(R) Celeron(R) 6305 @ 1.80GHz (2 cores)
+18:45:09 [App     ] RAM: 7.48GB Physical Memory 8.80GB Virtual Memory
+18:45:09 [App     ] OS: Linux 7.3.9-1-MANJARO (x86_64)
+18:45:09 [App     ] Disk: 183.62GB (223.79GB) space
+18:45:09 [App     ] SSE & AVX compatible CPU & OS detected
+18:45:09 [App     ] Command line: InterfaceCOLMAP --input-file /output/work/video-fb068c41e14313c1/05-undistorted --output-file /output/work/video-fb068c41e14313c1/06-scene/scene.mvs --working-folder /output/work/video-fb068c41e14313c1/06-scene --image-folder /output/work/video-fb068c41e14313c1/05-undistorted/images --max-threads 2
+18:45:09 [App     ] Reading cameras: /output/work/video-fb068c41e14313c1/05-undistorted/sparse/cameras.bin
+18:45:09 [App     ] Reading images: /output/work/video-fb068c41e14313c1/05-undistorted/sparse/images.bin
+18:45:09 [App     ] Reading points: /output/work/video-fb068c41e14313c1/05-undistorted/sparse/points3D.bin
+18:45:09 [App     ] Reading patch-match configuration: /output/work/video-fb068c41e14313c1/05-undistorted/stereo/patch-match.cfg
+18:45:09 [App     ] Reading depth-maps/normal-maps: /output/work/video-fb068c41e14313c1/05-undistorted/stereo/depth_maps/ and /output/work/video-fb068c41e14313c1/05-undistorted/stereo/normal_maps/
+18:45:09 [App     ] Exported data: 18 images, 1349 points (13ms)
+18:45:09 [App     ] MEMORYINFO: {
+18:45:09 [App     ] 	VmPeak:	  201796 kB
+18:45:09 [App     ] 	VmSize:	  201740 kB
+18:45:09 [App     ] } ENDINFO

@@ -1,0 +1,1142 @@
+
+2026-12-27 19:22:50,218 INFO Entrada: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/video.mp4. Intermediários: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f.
+2026-12-27 19:22:50,971 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 19:22:50,972 INFO [1/7] Extrair e filtrar imagens.
+2026-12-27 19:22:51,048 INFO Vídeo a 29.97 fps. Amostragem prevista de 2.00 fps.
+2026-12-27 19:22:53,728 INFO 20 candidatos avaliados, 20 quadros aceitos.
+2026-12-27 19:22:54,241 INFO 24 quadros aceitos de 24. Descartados 0 por borrão e 0 por similaridade.
+2026-12-27 19:22:54,296 INFO [1/7] Tempo da etapa: 3.3 s.
+2026-12-27 19:22:54,296 INFO [2/7] Extrair SIFT em CPU.
+2026-12-27 19:22:54,296 INFO colmap feature_extractor --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/02-sift/database.db --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+
+==============================================================================
+Feature extraction
+==============================================================================
+
+2026-12-27 19:22:54,957 INFO [2/7] Tempo da etapa: 0.7 s.
+2026-12-27 19:22:54,957 WARNING Execução interrompida. Repita o comando para retomar.
+2026-12-27 19:22:54,957 INFO Tempo total desta execução: 4.7 s.
+
+2026-12-27 19:22:55,808 INFO Entrada: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/video.mp4. Intermediários: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f.
+2026-12-27 19:22:56,382 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 19:22:56,456 INFO [1/7] Extrair e filtrar imagens. Checkpoint recuperado.
+2026-12-27 19:22:56,457 INFO [2/7] Extrair SIFT em CPU.
+2026-12-27 19:22:56,458 INFO colmap feature_extractor --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/02-sift/database.db --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+
+==============================================================================
+Feature extraction
+==============================================================================
+
+Processed file [1/24]
+  Name:            frame_000000015.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        973
+Processed file [2/24]
+  Name:            frame_000000000.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        979
+Processed file [3/24]
+  Name:            frame_000000045.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        541
+Processed file [4/24]
+  Name:            frame_000000030.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        817
+Processed file [5/24]
+  Name:            frame_000000060.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        379
+Processed file [6/24]
+  Name:            frame_000000075.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        310
+Processed file [7/24]
+  Name:            frame_000000090.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        378
+Processed file [8/24]
+  Name:            frame_000000105.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        477
+Processed file [9/24]
+  Name:            frame_000000120.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        476
+Processed file [10/24]
+  Name:            frame_000000135.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        479
+Processed file [11/24]
+  Name:            frame_000000150.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        458
+Processed file [12/24]
+  Name:            frame_000000165.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        346
+Processed file [13/24]
+  Name:            frame_000000180.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        931
+Processed file [14/24]
+  Name:            frame_000000195.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        907
+Processed file [15/24]
+  Name:            frame_000000210.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        841
+Processed file [16/24]
+  Name:            frame_000000225.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        522
+Processed file [17/24]
+  Name:            frame_000000240.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        367
+Processed file [18/24]
+  Name:            frame_000000255.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        328
+Processed file [19/24]
+  Name:            frame_000000270.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        579
+Processed file [20/24]
+  Name:            frame_000000285.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        628
+Processed file [21/24]
+  Name:            frame_000000300.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        618
+Processed file [22/24]
+  Name:            frame_000000315.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        634
+Processed file [23/24]
+  Name:            frame_000000330.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        588
+Processed file [24/24]
+  Name:            frame_000000345.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        461
+Elapsed time: 0.422 [minutes]
+2026-12-27 19:23:21,839 INFO [2/7] Tempo da etapa: 25.4 s.
+2026-12-27 19:23:21,839 INFO [3/7] Encontrar correspondências.
+2026-12-27 19:23:21,853 INFO Modo de correspondência: exhaustive.
+2026-12-27 19:23:21,853 INFO colmap exhaustive_matcher --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/03-matches/database.db --SiftMatching.use_gpu 0 --SiftMatching.num_threads 2 --SiftMatching.max_num_matches 4096 --ExhaustiveMatching.block_size 24
+
+==============================================================================
+Exhaustive feature matching
+==============================================================================
+
+Matching block [1/1, 1/1] in 17.243s
+Elapsed time: 0.287 [minutes]
+2026-12-27 19:23:39,139 INFO 61 pares com pelo menos 15 correspondências verificadas.
+2026-12-27 19:23:39,140 INFO [3/7] Tempo da etapa: 17.3 s.
+2026-12-27 19:23:39,141 INFO [4/7] Reconstruir modelo esparso.
+2026-12-27 19:23:39,141 INFO colmap mapper --database_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/03-matches/database.db --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --output_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/04-sparse --Mapper.num_threads 2 --Mapper.min_model_size 5 --Mapper.max_num_models 5
+
+==============================================================================
+Loading database
+==============================================================================
+
+Loading cameras... 1 in 0.000s
+Loading matches... 61 in 0.000s
+Loading images... 24 in 0.001s (connected 24)
+Building correspondence graph... in 0.003s (ignored 0)
+
+Elapsed time: 0.000 [minutes]
+
+
+==============================================================================
+Finding good initial image pair
+==============================================================================
+
+  => No good initial image pair found.
+  => Relaxing the initialization constraints.
+
+==============================================================================
+Finding good initial image pair
+==============================================================================
+
+
+==============================================================================
+Initializing with image pair #13 and #15
+==============================================================================
+
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  1.122323e+01    0.00e+00    5.78e+01   0.00e+00   0.00e+00  1.00e+04        0    2.48e-04    1.02e-03
+   1  1.046871e+01    7.55e-01    3.35e+02   4.53e+00   9.64e-01  3.00e+04        1    4.20e-04    1.53e-03
+   2  1.044333e+01    2.54e-02    1.80e+00   6.68e-01   1.00e+00  9.00e+04        1    2.99e-04    1.84e-03
+   3  1.044327e+01    6.13e-05    1.10e+00   3.33e-01   1.01e+00  2.70e+05        1    2.97e-04    2.15e-03
+   4  1.044326e+01    4.10e-06    8.09e-01   3.72e-02   9.98e-01  8.10e+05        1    2.92e-04    2.45e-03
+   5  1.044326e+01    6.43e-06    1.14e+00   4.32e-01   9.82e-01  2.43e+06        1    2.93e-04    2.75e-03
+   6  1.044325e+01    1.03e-05    1.05e+01   1.33e+00   5.23e-01  2.43e+06        1    2.95e-04    3.05e-03
+   7  1.044323e+01    1.95e-05    1.05e+01   1.33e+00   6.74e-01  2.54e+06        1    2.93e-04    3.35e-03
+   8  1.044321e+01    1.86e-05    1.14e+01   1.39e+00   6.24e-01  2.58e+06        1    3.03e-04    3.66e-03
+   9  1.044319e+01    2.00e-05    1.18e+01   1.41e+00   6.25e-01  2.62e+06        1    2.92e-04    3.96e-03
+  10  1.044317e+01    2.02e-05    1.22e+01   1.43e+00   6.13e-01  2.65e+06        1    2.93e-04    4.26e-03
+  11  1.044315e+01    2.07e-05    1.25e+01   1.45e+00   6.06e-01  2.67e+06        1    3.01e-04    4.56e-03
+  12  1.044313e+01    2.10e-05    1.27e+01   1.47e+00   5.99e-01  2.69e+06        1    2.93e-04    4.86e-03
+  13  1.044311e+01    2.12e-05    1.29e+01   1.48e+00   5.94e-01  2.71e+06        1    2.93e-04    5.16e-03
+  14  1.044309e+01    2.14e-05    1.31e+01   1.49e+00   5.89e-01  2.73e+06        1    3.35e-04    5.50e-03
+  15  1.044306e+01    2.16e-05    1.32e+01   1.50e+00   5.85e-01  2.74e+06        1    2.95e-04    5.82e-03
+  16  1.044304e+01    2.18e-05    1.34e+01   1.50e+00   5.81e-01  2.75e+06        1    2.98e-04    6.15e-03
+  17  1.044302e+01    2.19e-05    1.35e+01   1.51e+00   5.78e-01  2.76e+06        1    2.99e-04    6.47e-03
+  18  1.044300e+01    2.20e-05    1.36e+01   1.52e+00   5.74e-01  2.77e+06        1    2.95e-04    6.78e-03
+  19  1.044298e+01    2.21e-05    1.37e+01   1.52e+00   5.72e-01  2.78e+06        1    2.94e-04    7.10e-03
+  20  1.044295e+01    2.22e-05    1.38e+01   1.53e+00   5.69e-01  2.79e+06        1    2.93e-04    7.41e-03
+  21  1.044293e+01    2.23e-05    1.38e+01   1.53e+00   5.67e-01  2.79e+06        1    3.18e-04    7.74e-03
+  22  1.044291e+01    2.24e-05    1.39e+01   1.53e+00   5.64e-01  2.80e+06        1    2.95e-04    8.08e-03
+  23  1.044289e+01    2.24e-05    1.40e+01   1.54e+00   5.62e-01  2.81e+06        1    2.93e-04    8.38e-03
+  24  1.044286e+01    2.25e-05    1.40e+01   1.54e+00   5.60e-01  2.81e+06        1    2.99e-04    8.69e-03
+  25  1.044284e+01    2.25e-05    1.41e+01   1.54e+00   5.58e-01  2.81e+06        1    2.93e-04    8.99e-03
+  26  1.044282e+01    2.26e-05    1.41e+01   1.55e+00   5.57e-01  2.82e+06        1    3.47e-04    9.34e-03
+  27  1.044280e+01    2.26e-05    1.42e+01   1.55e+00   5.55e-01  2.82e+06        1    3.01e-04    9.66e-03
+  28  1.044277e+01    2.27e-05    1.42e+01   1.55e+00   5.53e-01  2.83e+06        1    2.95e-04    9.99e-03
+  29  1.044275e+01    2.27e-05    1.42e+01   1.55e+00   5.52e-01  2.83e+06        1    2.94e-04    1.03e-02
+  30  1.044273e+01    2.27e-05    1.42e+01   1.55e+00   5.50e-01  2.83e+06        1    3.02e-04    1.06e-02
+  31  1.044271e+01    2.28e-05    1.43e+01   1.56e+00   5.49e-01  2.83e+06        1    2.94e-04    1.10e-02
+  32  1.044268e+01    2.28e-05    1.43e+01   1.56e+00   5.48e-01  2.84e+06        1    2.95e-04    1.13e-02
+  33  1.044266e+01    2.28e-05    1.43e+01   1.56e+00   5.47e-01  2.84e+06        1    2.97e-04    1.16e-02
+  34  1.044264e+01    2.28e-05    1.43e+01   1.56e+00   5.45e-01  2.84e+06        1    2.95e-04    1.19e-02
+  35  1.044261e+01    2.29e-05    1.44e+01   1.56e+00   5.44e-01  2.84e+06        1    2.95e-04    1.22e-02
+  36  1.044259e+01    2.29e-05    1.44e+01   1.56e+00   5.43e-01  2.85e+06        1    2.97e-04    1.25e-02
+  37  1.044257e+01    2.29e-05    1.44e+01   1.56e+00   5.42e-01  2.85e+06        1    2.94e-04    1.29e-02
+  38  1.044255e+01    2.29e-05    1.44e+01   1.56e+00   5.41e-01  2.85e+06        1    2.93e-04    1.32e-02
+  39  1.044252e+01    2.29e-05    1.44e+01   1.56e+00   5.40e-01  2.85e+06        1    2.98e-04    1.35e-02
+  40  1.044250e+01    2.29e-05    1.44e+01   1.56e+00   5.39e-01  2.85e+06        1    2.94e-04    1.38e-02
+  41  1.044248e+01    2.29e-05    1.44e+01   1.56e+00   5.38e-01  2.85e+06        1    2.93e-04    1.41e-02
+  42  1.044245e+01    2.29e-05    1.44e+01   1.56e+00   5.37e-01  2.85e+06        1    2.94e-04    1.44e-02
+  43  1.044243e+01    2.29e-05    1.44e+01   1.56e+00   5.36e-01  2.85e+06        1    2.98e-04    1.47e-02
+  44  1.044241e+01    2.29e-05    1.44e+01   1.57e+00   5.35e-01  2.86e+06        1    2.95e-04    1.51e-02
+  45  1.044238e+01    2.29e-05    1.44e+01   1.57e+00   5.35e-01  2.86e+06        1    2.93e-04    1.54e-02
+  46  1.044236e+01    2.29e-05    1.44e+01   1.57e+00   5.34e-01  2.86e+06        1    2.98e-04    1.57e-02
+  47  1.044234e+01    2.30e-05    1.44e+01   1.57e+00   5.33e-01  2.86e+06        1    2.95e-04    1.60e-02
+  48  1.044232e+01    2.29e-05    1.44e+01   1.57e+00   5.32e-01  2.86e+06        1    2.94e-04    1.63e-02
+  49  1.044229e+01    2.29e-05    1.44e+01   1.57e+00   5.31e-01  2.86e+06        1    3.08e-04    1.66e-02
+  50  1.044227e+01    2.29e-05    1.44e+01   1.57e+00   5.31e-01  2.86e+06        1    2.94e-04    1.70e-02
+  51  1.044225e+01    2.29e-05    1.44e+01   1.57e+00   5.30e-01  2.86e+06        1    2.93e-04    1.73e-02
+  52  1.044222e+01    2.29e-05    1.44e+01   1.57e+00   5.29e-01  2.86e+06        1    2.97e-04    1.76e-02
+  53  1.044220e+01    2.29e-05    1.44e+01   1.57e+00   5.29e-01  2.86e+06        1    2.98e-04    1.79e-02
+  54  1.044218e+01    2.29e-05    1.44e+01   1.56e+00   5.28e-01  2.86e+06        1    2.92e-04    1.82e-02
+  55  1.044216e+01    2.29e-05    1.44e+01   1.56e+00   5.27e-01  2.86e+06        1    2.98e-04    1.85e-02
+  56  1.044213e+01    2.29e-05    1.44e+01   1.56e+00   5.27e-01  2.86e+06        1    2.94e-04    1.89e-02
+  57  1.044211e+01    2.29e-05    1.44e+01   1.56e+00   5.26e-01  2.86e+06        1    2.94e-04    1.92e-02
+  58  1.044209e+01    2.29e-05    1.44e+01   1.56e+00   5.25e-01  2.86e+06        1    2.97e-04    1.95e-02
+  59  1.044206e+01    2.29e-05    1.44e+01   1.56e+00   5.25e-01  2.86e+06        1    3.22e-04    1.98e-02
+  60  1.044204e+01    2.29e-05    1.44e+01   1.56e+00   5.24e-01  2.87e+06        1    2.97e-04    2.02e-02
+  61  1.044202e+01    2.28e-05    1.43e+01   1.56e+00   5.24e-01  2.87e+06        1    2.98e-04    2.05e-02
+  62  1.044200e+01    2.28e-05    1.43e+01   1.56e+00   5.23e-01  2.87e+06        1    2.94e-04    2.08e-02
+  63  1.044197e+01    2.28e-05    1.43e+01   1.56e+00   5.23e-01  2.87e+06        1    2.94e-04    2.11e-02
+  64  1.044195e+01    2.28e-05    1.43e+01   1.56e+00   5.22e-01  2.87e+06        1    2.95e-04    2.14e-02
+  65  1.044193e+01    2.28e-05    1.43e+01   1.56e+00   5.22e-01  2.87e+06        1    2.98e-04    2.17e-02
+  66  1.044190e+01    2.28e-05    1.43e+01   1.56e+00   5.21e-01  2.87e+06        1    2.94e-04    2.21e-02
+  67  1.044188e+01    2.27e-05    1.43e+01   1.56e+00   5.21e-01  2.87e+06        1    2.94e-04    2.24e-02
+  68  1.044186e+01    2.27e-05    1.42e+01   1.56e+00   5.20e-01  2.87e+06        1    2.98e-04    2.27e-02
+  69  1.044184e+01    2.27e-05    1.42e+01   1.56e+00   5.20e-01  2.87e+06        1    2.94e-04    2.30e-02
+  70  1.044181e+01    2.27e-05    1.42e+01   1.56e+00   5.19e-01  2.87e+06        1    2.93e-04    2.33e-02
+  71  1.044179e+01    2.27e-05    1.42e+01   1.55e+00   5.19e-01  2.87e+06        1    2.99e-04    2.36e-02
+  72  1.044177e+01    2.26e-05    1.42e+01   1.55e+00   5.18e-01  2.87e+06        1    2.93e-04    2.39e-02
+  73  1.044175e+01    2.26e-05    1.41e+01   1.55e+00   5.18e-01  2.87e+06        1    2.93e-04    2.43e-02
+  74  1.044172e+01    2.26e-05    1.41e+01   1.55e+00   5.18e-01  2.87e+06        1    2.97e-04    2.46e-02
+  75  1.044170e+01    2.26e-05    1.41e+01   1.55e+00   5.17e-01  2.87e+06        1    2.95e-04    2.49e-02
+  76  1.044168e+01    2.25e-05    1.41e+01   1.55e+00   5.17e-01  2.87e+06        1    2.93e-04    2.52e-02
+  77  1.044166e+01    2.25e-05    1.41e+01   1.55e+00   5.16e-01  2.87e+06        1    2.97e-04    2.55e-02
+  78  1.044163e+01    2.25e-05    1.40e+01   1.55e+00   5.16e-01  2.87e+06        1    2.94e-04    2.58e-02
+  79  1.044161e+01    2.25e-05    1.40e+01   1.55e+00   5.16e-01  2.87e+06        1    2.93e-04    2.62e-02
+  80  1.044159e+01    2.24e-05    1.40e+01   1.55e+00   5.15e-01  2.87e+06        1    2.99e-04    2.65e-02
+  81  1.044157e+01    2.24e-05    1.40e+01   1.54e+00   5.15e-01  2.87e+06        1    2.94e-04    2.68e-02
+  82  1.044154e+01    2.24e-05    1.40e+01   1.54e+00   5.15e-01  2.87e+06        1    2.92e-04    2.71e-02
+  83  1.044152e+01    2.23e-05    1.39e+01   1.54e+00   5.14e-01  2.87e+06        1    2.94e-04    2.74e-02
+  84  1.044150e+01    2.23e-05    1.39e+01   1.54e+00   5.14e-01  2.87e+06        1    2.97e-04    2.77e-02
+  85  1.044148e+01    2.23e-05    1.39e+01   1.54e+00   5.14e-01  2.87e+06        1    2.95e-04    2.81e-02
+  86  1.044145e+01    2.22e-05    1.38e+01   1.54e+00   5.13e-01  2.87e+06        1    2.99e-04    2.84e-02
+  87  1.044143e+01    2.22e-05    1.38e+01   1.54e+00   5.13e-01  2.87e+06        1    3.17e-04    2.87e-02
+  88  1.044141e+01    2.22e-05    1.38e+01   1.53e+00   5.13e-01  2.87e+06        1    2.93e-04    2.90e-02
+  89  1.044139e+01    2.21e-05    1.38e+01   1.53e+00   5.13e-01  2.87e+06        1    2.94e-04    2.93e-02
+  90  1.044137e+01    2.21e-05    1.37e+01   1.53e+00   5.12e-01  2.87e+06        1    2.98e-04    2.96e-02
+  91  1.044134e+01    2.21e-05    1.37e+01   1.53e+00   5.12e-01  2.87e+06        1    3.12e-04    3.00e-02
+  92  1.044132e+01    2.20e-05    1.37e+01   1.53e+00   5.12e-01  2.87e+06        1    2.93e-04    3.03e-02
+  93  1.044130e+01    2.20e-05    1.37e+01   1.53e+00   5.12e-01  2.87e+06        1    2.96e-04    3.06e-02
+  94  1.044128e+01    2.19e-05    1.36e+01   1.53e+00   5.11e-01  2.87e+06        1    2.93e-04    3.09e-02
+  95  1.044126e+01    2.19e-05    1.36e+01   1.52e+00   5.11e-01  2.87e+06        1    2.92e-04    3.12e-02
+  96  1.044123e+01    2.19e-05    1.36e+01   1.52e+00   5.11e-01  2.87e+06        1    3.15e-04    3.15e-02
+  97  1.044121e+01    2.18e-05    1.35e+01   1.52e+00   5.11e-01  2.87e+06        1    2.94e-04    3.18e-02
+  98  1.044119e+01    2.18e-05    1.35e+01   1.52e+00   5.11e-01  2.87e+06        1    2.95e-04    3.21e-02
+  99  1.044117e+01    2.17e-05    1.35e+01   1.52e+00   5.11e-01  2.87e+06        1    2.98e-04    3.25e-02
+ 100  1.044115e+01    2.17e-05    1.34e+01   1.52e+00   5.10e-01  2.87e+06        1    2.95e-04    3.28e-02
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 264
+   Parameters : 205
+   Iterations : 101
+         Time : 0.0328472 [s]
+ Initial cost : 0.206185 [px]
+   Final cost : 0.198871 [px]
+  Termination : No convergence
+
+  => Filtered observations: 0
+  => Filtered images: 0
+
+==============================================================================
+Registering image #1 (3)
+==============================================================================
+
+  => Image sees 55 / 624 points
+
+Pose refinement report
+----------------------
+    Residuals : 110
+   Parameters : 6
+   Iterations : 23
+         Time : 0.00302792 [s]
+ Initial cost : 0.577463 [px]
+   Final cost : 0.545351 [px]
+  Termination : Convergence
+
+  => Continued observations: 55
+  => Added observations: 560
+
+Bundle adjustment report
+------------------------
+    Residuals : 1494
+   Parameters : 973
+   Iterations : 26
+         Time : 0.05598 [s]
+ Initial cost : 0.389296 [px]
+   Final cost : 0.294089 [px]
+  Termination : No convergence
+
+  => Merged observations: 0
+  => Completed observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+
+==============================================================================
+Retriangulation
+==============================================================================
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Retriangulated observations: 0
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  1.661798e+02    0.00e+00    1.29e+03   0.00e+00   0.00e+00  1.00e+04        0    1.25e-03    2.46e-03
+   1  1.576557e+02    8.52e+00    4.43e+02   5.74e+00   9.75e-01  3.00e+04        1    2.14e-03    4.70e-03
+   2  1.640511e+02   -6.40e+00    4.43e+02   2.32e+01  -1.14e+00  1.50e+04        1    8.82e-04    5.64e-03
+   3  1.554113e+02    2.24e+00    1.07e+03   1.09e+01   7.41e-01  1.69e+04        1    1.92e-03    7.60e-03
+   4  1.527311e+02    2.68e+00    1.30e+03   1.33e+01   7.11e-01  1.82e+04        1    1.95e-03    9.59e-03
+   5  1.498873e+02    2.84e+00    1.42e+03   1.52e+01   6.82e-01  1.92e+04        1    1.98e-03    1.16e-02
+   6  1.469134e+02    2.97e+00    1.47e+03   1.66e+01   6.73e-01  2.00e+04        1    1.95e-03    1.36e-02
+   7  1.439209e+02    2.99e+00    1.50e+03   1.76e+01   6.61e-01  2.07e+04        1    1.98e-03    1.56e-02
+   8  1.409203e+02    3.00e+00    1.52e+03   1.84e+01   6.57e-01  2.13e+04        1    1.95e-03    1.76e-02
+   9  1.379520e+02    2.97e+00    1.54e+03   1.89e+01   6.53e-01  2.20e+04        1    1.95e-03    1.96e-02
+  10  1.350269e+02    2.93e+00    1.55e+03   1.94e+01   6.52e-01  2.26e+04        1    1.95e-03    2.16e-02
+  11  1.321596e+02    2.87e+00    1.56e+03   1.97e+01   6.51e-01  2.33e+04        1    1.95e-03    2.35e-02
+  12  1.293570e+02    2.80e+00    1.57e+03   1.99e+01   6.51e-01  2.39e+04        1    2.00e-03    2.55e-02
+  13  1.266245e+02    2.73e+00    1.58e+03   2.00e+01   6.51e-01  2.46e+04        1    1.96e-03    2.75e-02
+  14  1.239653e+02    2.66e+00    1.58e+03   2.01e+01   6.52e-01  2.53e+04        1    1.96e-03    2.95e-02
+  15  1.213814e+02    2.58e+00    1.59e+03   2.02e+01   6.53e-01  2.60e+04        1    2.39e-03    3.20e-02
+  16  1.188739e+02    2.51e+00    1.60e+03   2.03e+01   6.53e-01  2.68e+04        1    2.18e-03    3.42e-02
+  17  1.164434e+02    2.43e+00    1.61e+03   2.03e+01   6.54e-01  2.76e+04        1    2.04e-03    3.63e-02
+  18  1.140903e+02    2.35e+00    1.61e+03   2.03e+01   6.55e-01  2.85e+04        1    1.96e-03    3.83e-02
+  19  1.118146e+02    2.28e+00    1.62e+03   2.03e+01   6.56e-01  2.94e+04        1    1.95e-03    4.03e-02
+  20  1.096162e+02    2.20e+00    1.62e+03   2.03e+01   6.57e-01  3.03e+04        1    1.95e-03    4.23e-02
+  21  1.074951e+02    2.12e+00    1.63e+03   2.02e+01   6.58e-01  3.13e+04        1    1.95e-03    4.43e-02
+  22  1.054511e+02    2.04e+00    1.63e+03   2.02e+01   6.59e-01  3.24e+04        1    2.01e-03    4.63e-02
+  23  1.034840e+02    1.97e+00    1.63e+03   2.01e+01   6.60e-01  3.35e+04        1    1.95e-03    4.83e-02
+  24  1.015935e+02    1.89e+00    1.63e+03   2.00e+01   6.61e-01  3.46e+04        1    1.96e-03    5.03e-02
+  25  9.977936e+01    1.81e+00    1.63e+03   2.00e+01   6.63e-01  3.59e+04        1    1.97e-03    5.23e-02
+  26  9.804124e+01    1.74e+00    1.62e+03   1.99e+01   6.64e-01  3.72e+04        1    3.17e-03    5.56e-02
+  27  9.637872e+01    1.66e+00    1.61e+03   1.98e+01   6.65e-01  3.86e+04        1    2.00e-03    5.77e-02
+  28  9.479133e+01    1.59e+00    1.61e+03   1.96e+01   6.66e-01  4.00e+04        1    1.97e-03    5.97e-02
+  29  9.327852e+01    1.51e+00    1.59e+03   1.95e+01   6.67e-01  4.16e+04        1    1.95e-03    6.17e-02
+  30  9.183968e+01    1.44e+00    1.58e+03   1.94e+01   6.69e-01  4.32e+04        1    1.95e-03    6.37e-02
+  31  9.047409e+01    1.37e+00    1.57e+03   1.92e+01   6.70e-01  4.50e+04        1    1.95e-03    6.56e-02
+  32  8.918093e+01    1.29e+00    1.55e+03   1.90e+01   6.71e-01  4.69e+04        1    1.95e-03    6.76e-02
+  33  8.795930e+01    1.22e+00    1.53e+03   1.89e+01   6.73e-01  4.89e+04        1    1.95e-03    6.96e-02
+  34  8.680819e+01    1.15e+00    1.51e+03   1.87e+01   6.74e-01  5.11e+04        1    1.96e-03    7.16e-02
+  35  8.572648e+01    1.08e+00    1.48e+03   1.85e+01   6.76e-01  5.34e+04        1    1.98e-03    7.36e-02
+  36  8.471295e+01    1.01e+00    1.45e+03   1.82e+01   6.77e-01  5.59e+04        1    1.94e-03    7.56e-02
+  37  8.376626e+01    9.47e-01    1.42e+03   1.80e+01   6.79e-01  5.86e+04        1    1.94e-03    7.75e-02
+  38  8.288495e+01    8.81e-01    1.39e+03   1.77e+01   6.81e-01  6.15e+04        1    1.96e-03    7.95e-02
+  39  8.206748e+01    8.17e-01    1.35e+03   1.75e+01   6.83e-01  6.47e+04        1    1.94e-03    8.15e-02
+  40  8.131215e+01    7.55e-01    1.31e+03   1.72e+01   6.85e-01  6.82e+04        1    1.94e-03    8.35e-02
+  41  8.061719e+01    6.95e-01    1.27e+03   1.69e+01   6.87e-01  7.20e+04        1    2.14e-03    8.56e-02
+  42  7.998068e+01    6.37e-01    1.23e+03   1.65e+01   6.90e-01  7.61e+04        1    2.02e-03    8.78e-02
+  43  7.940061e+01    5.80e-01    1.19e+03   1.62e+01   6.92e-01  8.07e+04        1    2.10e-03    9.00e-02
+  44  7.887486e+01    5.26e-01    1.14e+03   1.58e+01   6.95e-01  8.58e+04        1    3.39e-03    9.34e-02
+  45  7.840118e+01    4.74e-01    1.09e+03   1.54e+01   6.98e-01  9.15e+04        1    2.01e-03    9.55e-02
+  46  7.797724e+01    4.24e-01    1.03e+03   1.50e+01   7.01e-01  9.79e+04        1    1.96e-03    9.75e-02
+  47  7.760061e+01    3.77e-01    9.78e+02   1.46e+01   7.05e-01  1.05e+05        1    2.60e-03    1.00e-01
+  48  7.726875e+01    3.32e-01    9.21e+02   1.41e+01   7.09e-01  1.13e+05        1    2.00e-03    1.02e-01
+  49  7.697903e+01    2.90e-01    8.62e+02   1.36e+01   7.13e-01  1.23e+05        1    3.52e-03    1.06e-01
+  50  7.672874e+01    2.50e-01    8.01e+02   1.31e+01   7.17e-01  1.34e+05        1    3.86e-03    1.10e-01
+  51  7.651511e+01    2.14e-01    7.39e+02   1.26e+01   7.23e-01  1.47e+05        1    4.59e-03    1.15e-01
+  52  7.633528e+01    1.80e-01    6.75e+02   1.20e+01   7.28e-01  1.62e+05        1    3.55e-03    1.18e-01
+  53  7.618634e+01    1.49e-01    6.10e+02   1.14e+01   7.35e-01  1.81e+05        1    2.55e-03    1.21e-01
+  54  7.606533e+01    1.21e-01    5.44e+02   1.07e+01   7.42e-01  2.04e+05        1    3.88e-03    1.25e-01
+  55  7.596926e+01    9.61e-02    4.78e+02   1.01e+01   7.51e-01  2.33e+05        1    2.03e-03    1.27e-01
+  56  7.589514e+01    7.41e-02    4.12e+02   9.32e+00   7.60e-01  2.72e+05        1    1.94e-03    1.29e-01
+  57  7.583993e+01    5.52e-02    3.47e+02   8.54e+00   7.72e-01  3.24e+05        1    1.94e-03    1.31e-01
+  58  7.580067e+01    3.93e-02    2.83e+02   7.70e+00   7.86e-01  3.99e+05        1    1.94e-03    1.33e-01
+  59  7.577441e+01    2.63e-02    2.21e+02   6.80e+00   8.04e-01  5.14e+05        1    2.10e-03    1.35e-01
+  60  7.575829e+01    1.61e-02    1.62e+02   5.81e+00   8.26e-01  7.11e+05        1    1.98e-03    1.37e-01
+  61  7.574958e+01    8.70e-03    1.07e+02   4.73e+00   8.55e-01  1.11e+06        1    1.94e-03    1.39e-01
+  62  7.574576e+01    3.82e-03    5.98e+01   3.53e+00   8.94e-01  2.17e+06        1    2.05e-03    1.41e-01
+  63  7.574462e+01    1.15e-03    2.37e+01   2.22e+00   9.45e-01  6.52e+06        1    1.95e-03    1.43e-01
+  64  7.574446e+01    1.59e-04    4.00e+00   9.11e-01   9.96e-01  1.96e+07        1    1.93e-03    1.45e-01
+  65  7.574445e+01    4.22e-06    1.94e+00   1.44e-01   1.02e+00  5.87e+07        1    1.94e-03    1.47e-01
+  66  7.574445e+01    1.92e-08    1.65e-02   1.07e-02   1.06e+00  1.76e+08        1    2.03e-03    1.49e-01
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 1494
+   Parameters : 973
+   Iterations : 67
+         Time : 0.148666 [s]
+ Initial cost : 0.333514 [px]
+   Final cost : 0.225165 [px]
+  Termination : Convergence
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+  => Filtered images: 0
+
+==============================================================================
+Registering image #14 (4)
+==============================================================================
+
+  => Image sees 261 / 646 points
+
+Pose refinement report
+----------------------
+    Residuals : 522
+   Parameters : 6
+   Iterations : 4
+         Time : 0.00221515 [s]
+ Initial cost : 0.278701 [px]
+   Final cost : 0.277544 [px]
+  Termination : Convergence
+
+  => Continued observations: 261
+  => Added observations: 231
+
+Bundle adjustment report
+------------------------
+    Residuals : 2478
+   Parameters : 1264
+   Iterations : 9
+         Time : 0.0353911 [s]
+ Initial cost : 0.236977 [px]
+   Final cost : 0.22076 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 13
+  => Filtered observations: 0
+  => Changed observations: 0.010492
+
+Bundle adjustment report
+------------------------
+    Residuals : 2504
+   Parameters : 1264
+   Iterations : 10
+         Time : 0.0379469 [s]
+ Initial cost : 0.256087 [px]
+   Final cost : 0.248355 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+
+==============================================================================
+Retriangulation
+==============================================================================
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Retriangulated observations: 0
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  1.544469e+02    0.00e+00    1.98e+00   0.00e+00   0.00e+00  1.00e+04        0    2.07e-03    3.90e-03
+   1  1.544469e+02    6.73e-07    5.15e-02   1.33e-04   1.00e+00  3.00e+04        1    3.74e-03    7.66e-03
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 2504
+   Parameters : 1264
+   Iterations : 2
+         Time : 0.00773501 [s]
+ Initial cost : 0.248355 [px]
+   Final cost : 0.248355 [px]
+  Termination : Convergence
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+  => Filtered images: 0
+
+==============================================================================
+Registering image #2 (5)
+==============================================================================
+
+  => Image sees 289 / 630 points
+
+Pose refinement report
+----------------------
+    Residuals : 578
+   Parameters : 6
+   Iterations : 4
+         Time : 0.00244403 [s]
+ Initial cost : 0.285817 [px]
+   Final cost : 0.28513 [px]
+  Termination : Convergence
+
+  => Continued observations: 289
+  => Added observations: 154
+
+Bundle adjustment report
+------------------------
+    Residuals : 3390
+   Parameters : 1435
+   Iterations : 13
+         Time : 0.0756531 [s]
+ Initial cost : 0.246806 [px]
+   Final cost : 0.232173 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 25
+  => Filtered observations: 0
+  => Changed observations: 0.014749
+
+Bundle adjustment report
+------------------------
+    Residuals : 3440
+   Parameters : 1435
+   Iterations : 2
+         Time : 0.0112791 [s]
+ Initial cost : 0.267691 [px]
+   Final cost : 0.261996 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+
+==============================================================================
+Retriangulation
+==============================================================================
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Retriangulated observations: 0
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  2.361288e+02    0.00e+00    6.41e+00   0.00e+00   0.00e+00  1.00e+04        0    2.81e-03    5.23e-03
+   1  2.360922e+02    3.67e-02    4.46e+00   2.78e+00   9.99e-01  3.00e+04        1    5.36e-03    1.06e-02
+   2  2.360463e+02    4.59e-02    1.87e+01   5.97e+00   9.87e-01  9.00e+04        1    5.92e-03    1.66e-02
+   3  2.360102e+02    3.61e-02    3.85e+01   8.19e+00   9.38e-01  2.70e+05        1    5.11e-03    2.17e-02
+   4  2.359968e+02    1.34e-02    3.20e+01   6.37e+00   9.13e-01  6.16e+05        1    5.58e-03    2.73e-02
+   5  2.359919e+02    4.83e-03    1.49e+01   3.49e+00   9.47e-01  1.85e+06        1    5.18e-03    3.25e-02
+   6  2.359903e+02    1.62e-03    1.37e+01   2.36e+00   9.35e-01  5.40e+06        1    5.25e-03    3.78e-02
+   7  2.359900e+02    2.68e-04    1.97e+00   8.53e-01   1.00e+00  1.62e+07        1    5.15e-03    4.30e-02
+   8  2.359900e+02    5.72e-06    1.78e+00   1.29e-01   1.03e+00  4.86e+07        1    5.10e-03    4.81e-02
+   9  2.359900e+02    2.85e-08    1.51e-02   9.70e-03   1.06e+00  1.46e+08        1    5.07e-03    5.32e-02
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 3440
+   Parameters : 1435
+   Iterations : 10
+         Time : 0.053283 [s]
+ Initial cost : 0.261996 [px]
+   Final cost : 0.261919 [px]
+  Termination : Convergence
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+  => Filtered images: 0
+
+==============================================================================
+Registering image #4 (6)
+==============================================================================
+
+  => Image sees 222 / 549 points
+
+Pose refinement report
+----------------------
+    Residuals : 446
+   Parameters : 6
+   Iterations : 7
+         Time : 0.00323391 [s]
+ Initial cost : 0.595448 [px]
+   Final cost : 0.340909 [px]
+  Termination : Convergence
+
+  => Continued observations: 222
+  => Added observations: 85
+
+Bundle adjustment report
+------------------------
+    Residuals : 4054
+   Parameters : 1534
+   Iterations : 12
+         Time : 0.077724 [s]
+ Initial cost : 0.290121 [px]
+   Final cost : 0.28044 [px]
+  Termination : Convergence
+
+  => Merged observations: 10
+  => Completed observations: 19
+  => Filtered observations: 9
+  => Changed observations: 0.018747
+
+Bundle adjustment report
+------------------------
+    Residuals : 4072
+   Parameters : 1519
+   Iterations : 9
+         Time : 0.059819 [s]
+ Initial cost : 0.281919 [px]
+   Final cost : 0.275615 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 4
+  => Filtered observations: 0
+  => Changed observations: 0.001965
+
+==============================================================================
+Retriangulation
+==============================================================================
+
+  => Completed observations: 2
+  => Merged observations: 0
+  => Retriangulated observations: 0
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  3.223504e+02    0.00e+00    3.71e+02   0.00e+00   0.00e+00  1.00e+04        0    4.20e-03    7.36e-03
+   1  3.211076e+02    1.24e+00    1.41e+00   7.65e-01   1.00e+00  3.00e+04        1    9.13e-03    1.65e-02
+   2  3.211001e+02    7.53e-03    1.97e+00   1.57e+00   1.00e+00  9.00e+04        1    7.02e-03    2.36e-02
+   3  3.210946e+02    5.46e-03    3.70e+00   1.45e+00   1.00e+00  2.70e+05        1    6.54e-03    3.02e-02
+   4  3.210890e+02    5.60e-03    1.29e+01   6.21e-01   9.85e-01  8.10e+05        1    6.39e-03    3.66e-02
+   5  3.210843e+02    4.73e-03    2.49e+01   2.46e+00   9.22e-01  2.04e+06        1    6.86e-03    4.35e-02
+   6  3.210824e+02    1.85e-03    1.25e+01   1.92e+00   9.48e-01  6.12e+06        1    6.42e-03    4.99e-02
+   7  3.210822e+02    2.49e-04    1.98e+00   6.87e-01   1.00e+00  1.84e+07        1    6.93e-03    5.69e-02
+   8  3.210822e+02    4.47e-06    1.00e+00   9.32e-02   1.03e+00  5.51e+07        1    6.71e-03    6.36e-02
+   9  3.210822e+02    2.18e-08    8.00e-03   6.46e-03   1.07e+00  1.65e+08        1    6.55e-03    7.02e-02
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 4084
+   Parameters : 1522
+   Iterations : 10
+         Time : 0.0703862 [s]
+ Initial cost : 0.280945 [px]
+   Final cost : 0.280392 [px]
+  Termination : Convergence
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+  => Filtered images: 0
+
+==============================================================================
+Registering image #16 (7)
+==============================================================================
+
+  => Image sees 82 / 332 points
+
+Pose refinement report
+----------------------
+    Residuals : 160
+   Parameters : 6
+   Iterations : 8
+         Time : 0.00308394 [s]
+ Initial cost : 0.407534 [px]
+   Final cost : 0.404829 [px]
+  Termination : Convergence
+
+  => Continued observations: 80
+  => Added observations: 131
+
+Bundle adjustment report
+------------------------
+    Residuals : 3374
+   Parameters : 743
+   Iterations : 12
+         Time : 0.0534811 [s]
+ Initial cost : 0.349095 [px]
+   Final cost : 0.327576 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 12
+  => Filtered observations: 6
+  => Changed observations: 0.009264
+
+Bundle adjustment report
+------------------------
+    Residuals : 3386
+   Parameters : 740
+   Iterations : 2
+         Time : 0.00854301 [s]
+ Initial cost : 0.319991 [px]
+   Final cost : 0.313364 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 2
+  => Filtered observations: 0
+  => Changed observations: 0.001026
+
+==============================================================================
+Retriangulation
+==============================================================================
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Retriangulated observations: 0
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  3.821481e+02    0.00e+00    8.23e+02   0.00e+00   0.00e+00  1.00e+04        0    3.86e-03    7.21e-03
+   1  3.794544e+02    2.69e+00    7.14e+00   1.91e+00   1.00e+00  3.00e+04        1    7.60e-03    1.49e-02
+   2  3.794310e+02    2.34e-02    2.40e+01   4.28e+00   9.90e-01  9.00e+04        1    7.19e-03    2.22e-02
+   3  3.794087e+02    2.24e-02    4.83e+01   5.84e+00   9.55e-01  2.70e+05        1    7.24e-03    2.95e-02
+   4  3.793854e+02    2.33e-02    5.72e+01   5.34e+00   9.32e-01  7.57e+05        1    7.30e-03    3.69e-02
+   5  3.793687e+02    1.67e-02    1.20e+02   4.36e+00   8.54e-01  1.17e+06        1    7.83e-03    4.50e-02
+   6  3.793617e+02    7.01e-03    3.92e+01   2.21e+00   9.65e-01  3.52e+06        1    7.45e-03    5.25e-02
+   7  3.793608e+02    9.38e-04    9.19e+00   1.05e+00   9.91e-01  1.06e+07        1    9.33e-03    6.20e-02
+   8  3.793607e+02    3.60e-05    1.80e+00   1.90e-01   1.02e+00  3.17e+07        1    7.77e-03    6.99e-02
+   9  3.793607e+02    2.04e-07    4.75e-02   1.44e-02   1.05e+00  9.51e+07        1    7.20e-03    7.72e-02
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 4522
+   Parameters : 1678
+   Iterations : 10
+         Time : 0.077425 [s]
+ Initial cost : 0.290704 [px]
+   Final cost : 0.289642 [px]
+  Termination : Convergence
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+  => Filtered images: 0
+
+==============================================================================
+Registering image #3 (8)
+==============================================================================
+
+  => Image sees 118 / 326 points
+
+Pose refinement report
+----------------------
+    Residuals : 234
+   Parameters : 6
+   Iterations : 5
+         Time : 0.00135994 [s]
+ Initial cost : 0.344692 [px]
+   Final cost : 0.343006 [px]
+  Termination : Convergence
+
+  => Continued observations: 116
+  => Added observations: 47
+
+Bundle adjustment report
+------------------------
+    Residuals : 3674
+   Parameters : 761
+   Iterations : 6
+         Time : 0.027432 [s]
+ Initial cost : 0.297277 [px]
+   Final cost : 0.291721 [px]
+  Termination : Convergence
+
+  => Merged observations: 9
+  => Completed observations: 14
+  => Filtered observations: 3
+  => Changed observations: 0.012422
+
+Bundle adjustment report
+------------------------
+    Residuals : 3670
+   Parameters : 719
+   Iterations : 2
+         Time : 0.00899792 [s]
+ Initial cost : 0.319352 [px]
+   Final cost : 0.315397 [px]
+  Termination : Convergence
+
+  => Merged observations: 0
+  => Completed observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+
+==============================================================================
+Retriangulation
+==============================================================================
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Retriangulated observations: 0
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  4.264620e+02    0.00e+00    1.10e+03   0.00e+00   0.00e+00  1.00e+04        0    4.16e-03    7.68e-03
+   1  4.250929e+02    1.37e+00    9.02e+00   1.92e+00   1.00e+00  3.00e+04        1    9.52e-03    1.72e-02
+   2  4.250649e+02    2.80e-02    1.76e+01   3.99e+00   9.97e-01  9.00e+04        1    8.35e-03    2.56e-02
+   3  4.250443e+02    2.06e-02    1.78e+01   4.14e+00   9.96e-01  2.70e+05        1    7.95e-03    3.36e-02
+   4  4.250337e+02    1.06e-02    2.45e+01   9.84e-01   9.93e-01  8.10e+05        1    7.85e-03    4.15e-02
+   5  4.250277e+02    5.97e-03    3.68e+01   1.52e+00   9.65e-01  2.43e+06        1    7.87e-03    4.93e-02
+   6  4.250261e+02    1.62e-03    1.43e+01   1.23e+00   9.84e-01  7.29e+06        1    8.10e-03    5.75e-02
+   7  4.250260e+02    1.10e-04    1.80e+00   3.16e-01   1.01e+00  2.19e+07        1    8.25e-03    6.57e-02
+   8  4.250260e+02    1.00e-06    2.09e-01   3.16e-02   1.04e+00  6.56e+07        1    8.28e-03    7.40e-02
+   9  4.250260e+02    5.08e-09    9.88e-04   1.93e-03   1.06e+00  1.97e+08        1    7.92e-03    8.20e-02
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 4870
+   Parameters : 1729
+   Iterations : 10
+         Time : 0.0821769 [s]
+ Initial cost : 0.295921 [px]
+   Final cost : 0.295422 [px]
+  Termination : Convergence
+
+  => Completed observations: 0
+  => Merged observations: 0
+  => Filtered observations: 0
+  => Changed observations: 0.000000
+  => Filtered images: 0
+
+==============================================================================
+Finding good initial image pair
+==============================================================================
+
+
+==============================================================================
+Initializing with image pair #9 and #8
+==============================================================================
+
+
+==============================================================================
+Global bundle adjustment
+==============================================================================
+
+iter      cost      cost_change  |gradient|   |step|    tr_ratio  tr_radius  ls_iter  iter_time  total_time
+   0  2.043622e+01    0.00e+00    1.37e+03   0.00e+00   0.00e+00  1.00e+04        0    2.20e-04    5.17e-04
+   1  2.005463e+01    3.82e-01    8.70e+02   1.39e+01   1.38e-01  7.25e+03        1    3.46e-04    8.80e-04
+   2  1.761314e+01    2.44e+00    3.74e+01   1.69e+01   9.97e-01  2.18e+04        1    2.88e-04    1.18e-03
+   3  1.764497e+01   -3.18e-02    3.74e+01   4.68e+01  -1.57e-01  1.09e+04        1    1.21e-04    1.37e-03
+   4  1.750640e+01    1.07e-01    3.95e+01   2.49e+01   8.69e-01  1.82e+04        1    2.90e-04    1.69e-03
+   5  1.744837e+01    5.80e-02    8.00e+01   3.76e+01   3.85e-01  1.80e+04        1    2.87e-04    2.00e-03
+   6  1.732190e+01    1.26e-01    6.71e+01   3.42e+01   6.67e-01  1.87e+04        1    2.87e-04    2.32e-03
+   7  1.723701e+01    8.49e-02    8.62e+01   3.26e+01   6.08e-01  1.88e+04        1    3.01e-04    2.65e-03
+   8  1.716479e+01    7.22e-02    9.91e+01   3.05e+01   6.27e-01  1.92e+04        1    2.88e-04    2.97e-03
+   9  1.710741e+01    5.74e-02    1.06e+02   2.88e+01   6.22e-01  1.94e+04        1    2.87e-04    3.29e-03
+  10  1.705967e+01    4.77e-02    1.07e+02   2.74e+01   6.27e-01  1.98e+04        1    2.91e-04    3.61e-03
+  11  1.701964e+01    4.00e-02    1.06e+02   2.61e+01   6.30e-01  2.01e+04        1    3.96e-04    4.05e-03
+  12  1.698550e+01    3.41e-02    1.03e+02   2.50e+01   6.35e-01  2.05e+04        1    3.44e-04    4.44e-03
+  13  1.695604e+01    2.95e-02    9.95e+01   2.40e+01   6.40e-01  2.10e+04        1    2.95e-04    4.80e-03
+  14  1.693032e+01    2.57e-02    9.59e+01   2.32e+01   6.45e-01  2.15e+04        1    2.86e-04    5.10e-03
+  15  1.690768e+01    2.26e-02    9.22e+01   2.24e+01   6.49e-01  2.21e+04        1    2.86e-04    5.39e-03
+  16  1.688757e+01    2.01e-02    8.87e+01   2.18e+01   6.53e-01  2.27e+04        1    3.37e-04    5.73e-03
+  17  1.686961e+01    1.80e-02    8.53e+01   2.12e+01   6.56e-01  2.35e+04        1    2.88e-04    6.04e-03
+  18  1.685348e+01    1.61e-02    8.20e+01   2.07e+01   6.59e-01  2.42e+04        1    2.88e-04    6.35e-03
+  19  1.683894e+01    1.45e-02    7.89e+01   2.03e+01   6.62e-01  2.51e+04        1    2.97e-04    6.67e-03
+  20  1.682578e+01    1.32e-02    7.59e+01   1.98e+01   6.64e-01  2.60e+04        1    2.87e-04    6.98e-03
+  21  1.681386e+01    1.19e-02    7.31e+01   1.94e+01   6.66e-01  2.70e+04        1    2.86e-04    7.28e-03
+  22  1.680303e+01    1.08e-02    7.03e+01   1.91e+01   6.67e-01  2.80e+04        1    2.92e-04    7.60e-03
+  23  1.679319e+01    9.84e-03    6.75e+01   1.87e+01   6.69e-01  2.92e+04        1    5.07e-04    8.13e-03
+  24  1.678424e+01    8.95e-03    6.49e+01   1.84e+01   6.70e-01  3.04e+04        1    2.94e-04    8.46e-03
+  25  1.677611e+01    8.13e-03    6.23e+01   1.80e+01   6.72e-01  3.16e+04        1    2.88e-04    8.79e-03
+  26  1.676872e+01    7.39e-03    5.97e+01   1.77e+01   6.73e-01  3.30e+04        1    3.38e-04    9.16e-03
+  27  1.676201e+01    6.71e-03    5.72e+01   1.74e+01   6.74e-01  3.45e+04        1    2.93e-04    9.48e-03
+  28  1.675593e+01    6.08e-03    5.47e+01   1.71e+01   6.76e-01  3.60e+04        1    2.88e-04    9.80e-03
+  29  1.675042e+01    5.51e-03    5.23e+01   1.67e+01   6.77e-01  3.77e+04        1    2.87e-04    1.01e-02
+  30  1.674544e+01    4.98e-03    4.99e+01   1.64e+01   6.78e-01  3.95e+04        1    2.87e-04    1.04e-02
+  31  1.674095e+01    4.49e-03    4.76e+01   1.61e+01   6.80e-01  4.14e+04        1    2.99e-04    1.08e-02
+  32  1.673690e+01    4.05e-03    4.52e+01   1.57e+01   6.81e-01  4.35e+04        1    2.87e-04    1.11e-02
+  33  1.673327e+01    3.63e-03    4.30e+01   1.54e+01   6.83e-01  4.57e+04        1    2.86e-04    1.14e-02
+  34  1.673001e+01    3.26e-03    4.07e+01   1.50e+01   6.84e-01  4.81e+04        1    2.91e-04    1.17e-02
+  35  1.672711e+01    2.91e-03    3.85e+01   1.46e+01   6.86e-01  5.07e+04        1    2.87e-04    1.20e-02
+  36  1.672452e+01    2.59e-03    3.64e+01   1.43e+01   6.88e-01  5.35e+04        1    2.87e-04    1.23e-02
+  37  1.672222e+01    2.30e-03    3.43e+01   1.39e+01   6.90e-01  5.66e+04        1    2.98e-04    1.27e-02
+  38  1.672019e+01    2.03e-03    3.22e+01   1.35e+01   6.92e-01  6.00e+04        1    2.87e-04    1.30e-02
+  39  1.671840e+01    1.79e-03    3.02e+01   1.31e+01   6.94e-01  6.37e+04        1    2.87e-04    1.33e-02
+  40  1.671683e+01    1.57e-03    2.82e+01   1.27e+01   6.96e-01  6.78e+04        1    2.90e-04    1.36e-02
+  41  1.671547e+01    1.37e-03    2.63e+01   1.23e+01   6.99e-01  7.24e+04        1    2.86e-04    1.39e-02
+  42  1.671428e+01    1.18e-03    2.45e+01   1.19e+01   7.02e-01  7.74e+04        1    2.87e-04    1.42e-02
+  43  1.671326e+01    1.02e-03    2.26e+01   1.14e+01   7.05e-01  8.31e+04        1    2.91e-04    1.45e-02
+  44  1.671238e+01    8.77e-04    2.09e+01   1.10e+01   7.08e-01  8.96e+04        1    2.88e-04    1.49e-02
+  45  1.671164e+01    7.48e-04    1.92e+01   1.05e+01   7.12e-01  9.69e+04        1    2.86e-04    1.52e-02
+  46  1.671100e+01    6.34e-04    1.76e+01   1.00e+01   7.16e-01  1.05e+05        1    2.86e-04    1.54e-02
+  47  1.671047e+01    5.35e-04    1.61e+01   9.57e+00   7.20e-01  1.15e+05        1    3.21e-04    1.58e-02
+  48  1.671002e+01    4.51e-04    1.47e+01   9.09e+00   7.26e-01  1.27e+05        1    2.88e-04    1.61e-02
+  49  1.670964e+01    3.79e-04    1.34e+01   8.61e+00   7.32e-01  1.41e+05        1    2.86e-04    1.64e-02
+  50  1.670932e+01    3.20e-04    1.23e+01   8.14e+00   7.39e-01  1.58e+05        1    2.91e-04    1.67e-02
+  51  1.670904e+01    2.73e-04    1.13e+01   7.68e+00   7.48e-01  1.81e+05        1    2.87e-04    1.70e-02
+  52  1.670881e+01    2.39e-04    1.05e+01   7.24e+00   7.59e-01  2.10e+05        1    2.86e-04    1.73e-02
+  53  1.670859e+01    2.17e-04    1.00e+01   6.84e+00   7.71e-01  2.49e+05        1    2.96e-04    1.77e-02
+  54  1.670838e+01    2.08e-04    9.99e+00   6.49e+00   7.82e-01  3.03e+05        1    2.86e-04    1.80e-02
+  55  1.670817e+01    2.12e-04    1.05e+01   6.19e+00   7.87e-01  3.74e+05        1    2.86e-04    1.83e-02
+  56  1.670794e+01    2.29e-04    1.16e+01   5.92e+00   7.78e-01  4.52e+05        1    2.90e-04    1.86e-02
+  57  1.670769e+01    2.53e-04    1.32e+01   5.61e+00   7.52e-01  5.18e+05        1    2.85e-04    1.89e-02
+  58  1.670741e+01    2.79e-04    1.46e+01   5.23e+00   7.20e-01  5.67e+05        1    2.86e-04    1.92e-02
+  59  1.670710e+01    3.02e-04    1.57e+01   4.91e+00   6.92e-01  6.00e+05        1    2.91e-04    1.95e-02
+  60  1.670678e+01    3.22e-04    1.67e+01   4.69e+00   6.70e-01  6.25e+05        1    2.86e-04    1.98e-02
+  61  1.670645e+01    3.38e-04    1.75e+01   4.59e+00   6.54e-01  6.44e+05        1    2.87e-04    2.02e-02
+  62  1.670609e+01    3.50e-04    1.82e+01   4.55e+00   6.41e-01  6.58e+05        1    2.91e-04    2.05e-02
+  63  1.670573e+01    3.60e-04    1.89e+01   4.55e+00   6.31e-01  6.70e+05        1    2.87e-04    2.08e-02
+  64  1.670537e+01    3.69e-04    1.94e+01   4.57e+00   6.23e-01  6.80e+05        1    2.86e-04    2.11e-02
+  65  1.670499e+01    3.75e-04    1.99e+01   4.60e+00   6.16e-01  6.89e+05        1    2.86e-04    2.14e-02
+  66  1.670461e+01    3.80e-04    2.04e+01   4.63e+00   6.11e-01  6.96e+05        1    2.93e-04    2.17e-02
+  67  1.670423e+01    3.85e-04    2.07e+01   4.66e+00   6.06e-01  7.03e+05        1    2.87e-04    2.21e-02
+  68  1.670384e+01    3.88e-04    2.11e+01   4.69e+00   6.02e-01  7.09e+05        1    2.87e-04    2.24e-02
+  69  1.670345e+01    3.92e-04    2.14e+01   4.71e+00   5.99e-01  7.15e+05        1    2.97e-04    2.27e-02
+  70  1.670305e+01    3.94e-04    2.17e+01   4.74e+00   5.96e-01  7.20e+05        1    2.86e-04    2.30e-02
+  71  1.670266e+01    3.96e-04    2.19e+01   4.75e+00   5.94e-01  7.24e+05        1    2.86e-04    2.33e-02
+  72  1.670226e+01    3.98e-04    2.21e+01   4.77e+00   5.92e-01  7.29e+05        1    2.90e-04    2.36e-02
+  73  1.670186e+01    4.00e-04    2.23e+01   4.79e+00   5.90e-01  7.33e+05        1    2.91e-04    2.39e-02
+  74  1.670146e+01    4.01e-04    2.25e+01   4.80e+00   5.88e-01  7.37e+05        1    2.85e-04    2.42e-02
+  75  1.670105e+01    4.03e-04    2.27e+01   4.81e+00   5.87e-01  7.41e+05        1    3.14e-04    2.46e-02
+  76  1.670065e+01    4.04e-04    2.29e+01   4.82e+00   5.86e-01  7.45e+05        1    2.88e-04    2.49e-02
+  77  1.670025e+01    4.05e-04    2.30e+01   4.83e+00   5.84e-01  7.48e+05        1    2.87e-04    2.52e-02
+  78  1.669984e+01    4.05e-04    2.32e+01   4.84e+00   5.83e-01  7.52e+05        1    2.93e-04    2.55e-02
+  79  1.669943e+01    4.06e-04    2.33e+01   4.84e+00   5.83e-01  7.55e+05        1    2.86e-04    2.58e-02
+  80  1.669903e+01    4.07e-04    2.34e+01   4.85e+00   5.82e-01  7.59e+05        1    2.86e-04    2.61e-02
+  81  1.669862e+01    4.07e-04    2.36e+01   4.86e+00   5.81e-01  7.62e+05        1    2.86e-04    2.64e-02
+  82  1.669821e+01    4.08e-04    2.37e+01   4.86e+00   5.81e-01  7.65e+05        1    2.86e-04    2.68e-02
+  83  1.669780e+01    4.08e-04    2.38e+01   4.87e+00   5.80e-01  7.68e+05        1    2.87e-04    2.71e-02
+  84  1.669740e+01    4.08e-04    2.39e+01   4.87e+00   5.80e-01  7.71e+05        1    2.86e-04    2.74e-02
+  85  1.669699e+01    4.09e-04    2.40e+01   4.87e+00   5.79e-01  7.74e+05        1    2.99e-04    2.77e-02
+  86  1.669658e+01    4.09e-04    2.41e+01   4.88e+00   5.79e-01  7.77e+05        1    2.87e-04    2.80e-02
+  87  1.669617e+01    4.09e-04    2.42e+01   4.88e+00   5.78e-01  7.80e+05        1    2.86e-04    2.84e-02
+  88  1.669576e+01    4.09e-04    2.43e+01   4.88e+00   5.78e-01  7.83e+05        1    2.91e-04    2.87e-02
+  89  1.669535e+01    4.09e-04    2.44e+01   4.88e+00   5.78e-01  7.86e+05        1    2.86e-04    2.90e-02
+  90  1.669494e+01    4.09e-04    2.45e+01   4.89e+00   5.78e-01  7.89e+05        1    2.88e-04    2.93e-02
+  91  1.669453e+01    4.09e-04    2.46e+01   4.89e+00   5.78e-01  7.92e+05        1    2.98e-04    2.96e-02
+  92  1.669412e+01    4.09e-04    2.47e+01   4.89e+00   5.77e-01  7.95e+05        1    2.86e-04    3.00e-02
+  93  1.669372e+01    4.09e-04    2.48e+01   4.89e+00   5.77e-01  7.98e+05        1    2.87e-04    3.03e-02
+  94  1.669331e+01    4.09e-04    2.49e+01   4.89e+00   5.77e-01  8.01e+05        1    2.92e-04    3.06e-02
+  95  1.669290e+01    4.09e-04    2.49e+01   4.89e+00   5.77e-01  8.04e+05        1    2.86e-04    3.09e-02
+  96  1.669249e+01    4.09e-04    2.50e+01   4.89e+00   5.77e-01  8.07e+05        1    2.85e-04    3.12e-02
+  97  1.669208e+01    4.09e-04    2.51e+01   4.89e+00   5.77e-01  8.10e+05        1    3.24e-04    3.15e-02
+  98  1.669167e+01    4.08e-04    2.52e+01   4.89e+00   5.77e-01  8.13e+05        1    2.89e-04    3.18e-02
+  99  1.669126e+01    4.08e-04    2.53e+01   4.89e+00   5.77e-01  8.16e+05        1    2.86e-04    3.21e-02
+ 100  1.669086e+01    4.08e-04    2.53e+01   4.89e+00   5.77e-01  8.19e+05        1    2.87e-04    3.24e-02
+
+
+Bundle adjustment report
+------------------------
+    Residuals : 256
+   Parameters : 199
+   Iterations : 101
+         Time : 0.0325389 [s]
+ Initial cost : 0.28254 [px]
+   Final cost : 0.25534 [px]
+  Termination : No convergence
+
+  => Filtered observations: 0
+  => Filtered images: 0
+
+==============================================================================
+Finding good initial image pair
+==============================================================================
+
+  => No good initial image pair found.
+
+Elapsed time: 0.027 [minutes]
+2026-12-27 19:23:40,821 INFO Modelo 0 selecionado com 8/24 câmeras e 562 pontos esparsos.
+2026-12-27 19:23:40,822 INFO [4/7] Tempo da etapa: 1.7 s.
+2026-12-27 19:23:40,822 INFO [5/7] Corrigir distorção das imagens.
+2026-12-27 19:23:40,822 INFO colmap image_undistorter --image_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/01-frames --input_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/04-sparse/selected --output_path /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output_type COLMAP --max_image_size 1280
+
+==============================================================================
+Reading reconstruction
+==============================================================================
+
+ => Reconstruction with 8 images and 562 points
+
+==============================================================================
+Image undistortion
+==============================================================================
+
+Undistorting image [1/8]
+Undistorting image [2/8]
+Undistorting image [3/8]
+Undistorting image [4/8]
+Undistorting image [5/8]
+Undistorting image [6/8]
+Undistorting image [7/8]
+Undistorting image [8/8]
+Writing reconstruction...
+Writing configuration...
+Writing scripts...
+Elapsed time: 0.022 [minutes]
+2026-12-27 19:23:42,226 INFO [5/7] Tempo da etapa: 1.4 s.
+2026-12-27 19:23:42,226 INFO [6/7] Converter modelo para OpenMVS.
+2026-12-27 19:23:42,227 INFO InterfaceCOLMAP --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene/scene.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene --image-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/images --max-threads 2
+19:23:42 [App     ] OpenMVS x64 v2.3.0
+19:23:42 [App     ] Build date: Dec 27 2026, 18:05:13
+19:23:42 [App     ] CPU: Intel(R) Celeron(R) 6305 @ 1.80GHz (2 cores)
+19:23:42 [App     ] RAM: 7.48GB Physical Memory 8.80GB Virtual Memory
+19:23:42 [App     ] OS: Linux 7.3.9-1-MANJARO (x86_64)
+19:23:42 [App     ] Disk: 183.17GB (223.79GB) space
+19:23:42 [App     ] SSE & AVX compatible CPU & OS detected
+19:23:42 [App     ] Command line: InterfaceCOLMAP --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene/scene.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/06-scene --image-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/images --max-threads 2
+19:23:42 [App     ] Reading cameras: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/sparse/cameras.bin
+19:23:42 [App     ] Reading images: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/sparse/images.bin
+19:23:42 [App     ] Reading points: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/sparse/points3D.bin
+19:23:42 [App     ] Reading patch-match configuration: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/stereo/patch-match.cfg
+19:23:42 [App     ] Reading depth-maps/normal-maps: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/stereo/depth_maps/ and /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/05-undistorted/stereo/normal_maps/
+19:23:42 [App     ] Exported data: 8 images, 562 points (5ms)
+19:23:42 [App     ] MEMORYINFO: {
+19:23:42 [App     ] 	VmPeak:	  201632 kB
+19:23:42 [App     ] 	VmSize:	  201548 kB
+19:23:42 [App     ] } ENDINFO
+2026-12-27 19:23:42,370 INFO [6/7] Tempo da etapa: 0.1 s.
+2026-12-27 19:23:42,370 INFO [7/7] Densificar e estimar cores.
+2026-12-27 19:23:42,370 INFO DensifyPointCloud --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense/scene.mvs --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense/dense.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+19:23:42 [App     ] OpenMVS x64 v2.3.0
+19:23:42 [App     ] Build date: Dec 27 2026, 18:05:13
+19:23:42 [App     ] CPU: Intel(R) Celeron(R) 6305 @ 1.80GHz (2 cores)
+19:23:42 [App     ] RAM: 7.48GB Physical Memory 8.80GB Virtual Memory
+19:23:42 [App     ] OS: Linux 7.3.9-1-MANJARO (x86_64)
+19:23:42 [App     ] Disk: 183.17GB (223.79GB) space
+19:23:42 [App     ] SSE & AVX compatible CPU & OS detected
+19:23:42 [App     ] Command line: DensifyPointCloud --input-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense/scene.mvs --output-file /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense/dense.mvs --working-folder /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/work/video-d51f944679c8f91f/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+19:23:42 [App     ] Camera model loaded: platform 0; camera  0; f 2.196x2.196; poses 8
+19:23:42 [App     ] Scene loaded from interface format (3ms):
+	8 images (8 calibrated) with a total of 6.83 MPixels (0.85 MPixels/image)
+	562 points, 0 vertices, 0 faces
+19:23:42 [App     ] The camera directions mean is unbalanced; the scene will be considered unbounded (no ROI)
+19:23:42 [App     ] Point-cloud composed of 562 points with:
+ - visibility info (2435 views - 4.33 views/point):
+	        0 points with 1- views (0.00%)
+	        7 points with 2  views (1.25%)
+	      195 points with 3  views (34.70%)
+	      360 points with 4+ views (64.06%)
+	2 min / 4.33274 mean (1.45562 std) / 9 max
+19:23:42 [App     ] Preparing images for dense reconstruction completed: 8 images (111ms)
+19:23:42 [App     ] Selecting images for dense reconstruction completed: 8 images (3ms)
+Estimated depth-maps 1 (12.50%, 2s, ETA 17s)...Estimated depth-maps 2 (25.00%, 5s, ETA 17s)...Estimated depth-maps 3 (37.50%, 9s, ETA 15s)...Estimated depth-maps 4 (50.00%, 10s, ETA 10s)...Estimated depth-maps 5 (62.50%, 13s, ETA 7s)... Estimated depth-maps 6 (75.00%, 14s, ETA 4s)...Estimated depth-maps 7 (87.50%, 18s, ETA 2s)...Estimated depth-maps 8 (100.00%, 22s, ETA 0ms)...Estimated depth-maps 8 (100%, 22s670ms)          
+Geometric-consistent estimated depth-maps 1 (12.50%, 715ms, ETA 5s)...Geometric-consistent estimated depth-maps 2 (25.00%, 1s, ETA 4s)...   Geometric-consistent estimated depth-maps 3 (37.50%, 2s, ETA 4s)...Geometric-consistent estimated depth-maps 4 (50.00%, 2s, ETA 2s)...Geometric-consistent estimated depth-maps 5 (62.50%, 3s, ETA 2s)...Geometric-consistent estimated depth-maps 6 (75.00%, 3s, ETA 1s)...Geometric-consistent estimated depth-maps 7 (87.50%, 4s, ETA 700ms)...Geometric-consistent estimated depth-maps 8 (100.00%, 6s, ETA 0ms)... Geometric-consistent estimated depth-maps 8 (100%, 6s303ms)          
+Filtered depth-maps 1 (12.50%, 278ms, ETA 1s)...Filtered depth-maps 8 (100%, 334ms)             
+Fused depth-maps 8 (100%, 79ms)
+19:24:12 [App     ] Depth-maps fused and filtered: 8 depth-maps, 201459 depths, 44239 points (22%%) (106ms)
+19:24:12 [App     ] Densifying point-cloud completed: 44239 points (29s544ms)
+19:24:12 [App     ] Point-cloud 'dense.ply' saved: 44239 points (10ms)
+19:24:12 [App     ] Scene saved (124ms):
+	8 images (8 calibrated)
+	44239 points, 0 vertices, 0 faces
+19:24:12 [App     ] MEMORYINFO: {
+19:24:12 [App     ] 	VmPeak:	  574936 kB
+19:24:12 [App     ] 	VmSize:	  559608 kB
+19:24:12 [App     ] } ENDINFO
+2026-12-27 19:24:12,231 INFO [7/7] Tempo da etapa: 29.9 s.
+2026-12-27 19:24:12,235 INFO Nuvem densa colorida: /output/web/jobs/2d5ffe2df5704f3c993a5bdcad65aa7b/results/video-d51f944679c8f91f.ply (44239 vértices).
+2026-12-27 19:24:12,235 INFO Tempo total desta execução: 76.4 s.

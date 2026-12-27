@@ -1,0 +1,46 @@
+services:
+  fotogrametria:
+    build:
+      context: .
+      target: pipeline
+    user: "${DOCKER_UID:-1000}:${DOCKER_GID:-1000}"
+    init: true
+    cpus: 2.0
+    mem_limit: 5g
+    memswap_limit: 5g
+    network_mode: none
+    volumes:
+      - type: bind
+        source: ./input
+        target: /input
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./video
+        target: /video
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./output
+        target: /output
+        bind:
+          create_host_path: false
+  web:
+    build:
+      context: .
+      target: web
+    user: "${DOCKER_UID:-1000}:${DOCKER_GID:-1000}"
+    init: true
+    cpus: 2.0
+    mem_limit: 5g
+    memswap_limit: 5g
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - type: bind
+        source: ./output
+        target: /output
+        bind:
+          create_host_path: false

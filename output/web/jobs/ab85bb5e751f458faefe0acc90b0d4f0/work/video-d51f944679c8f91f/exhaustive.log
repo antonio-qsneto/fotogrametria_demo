@@ -1,0 +1,8 @@
+colmap exhaustive_matcher --database_path /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/03-matches/database.db --SiftMatching.use_gpu 0 --SiftMatching.num_threads 2 --SiftMatching.max_num_matches 4096 --ExhaustiveMatching.block_size 24
+
+==============================================================================
+Exhaustive feature matching
+==============================================================================
+
+Matching block [1/1, 1/1] in 18.432s
+Elapsed time: 0.307 [minutes]

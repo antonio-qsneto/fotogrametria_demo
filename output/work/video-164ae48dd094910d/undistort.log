@@ -1,0 +1,24 @@
+colmap image_undistorter --image_path /output/work/video-164ae48dd094910d/01-frames --input_path /output/work/video-164ae48dd094910d/04-sparse/selected --output_path /output/work/video-164ae48dd094910d/05-undistorted --output_type COLMAP --max_image_size 1280
+
+==============================================================================
+Reading reconstruction
+==============================================================================
+
+ => Reconstruction with 8 images and 565 points
+
+==============================================================================
+Image undistortion
+==============================================================================
+
+Undistorting image [1/8]
+Undistorting image [2/8]
+Undistorting image [3/8]
+Undistorting image [4/8]
+Undistorting image [5/8]
+Undistorting image [6/8]
+Undistorting image [7/8]
+Undistorting image [8/8]
+Writing reconstruction...
+Writing configuration...
+Writing scripts...
+Elapsed time: 0.030 [minutes]

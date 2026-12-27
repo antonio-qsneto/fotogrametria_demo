@@ -1,0 +1,42 @@
+2026-12-27 18:40:21,725 INFO Entrada: /input/video.mp4. Intermediários: /output/work/video-d51f944679c8f91f.
+2026-12-27 18:40:22,420 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 18:40:22,422 INFO [1/7] Extrair e filtrar imagens.
+2026-12-27 18:40:22,466 INFO Vídeo a 29.97 fps. Amostragem prevista de 2.00 fps.
+2026-12-27 18:40:25,623 INFO 20 candidatos avaliados, 20 quadros aceitos.
+2026-12-27 18:40:26,612 INFO 24 quadros aceitos de 24. Descartados 0 por borrão e 0 por similaridade.
+2026-12-27 18:40:26,787 INFO [1/7] Tempo da etapa: 4.4 s.
+2026-12-27 18:40:26,788 INFO [2/7] Extrair SIFT em CPU.
+2026-12-27 18:40:26,788 INFO colmap feature_extractor --database_path /output/work/video-d51f944679c8f91f/02-sift/database.db --image_path /output/work/video-d51f944679c8f91f/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+2026-12-27 18:41:18,584 INFO [2/7] Tempo da etapa: 51.8 s.
+2026-12-27 18:41:18,589 INFO [3/7] Encontrar correspondências.
+2026-12-27 18:41:18,617 INFO Modo de correspondência: exhaustive.
+2026-12-27 18:41:18,618 INFO colmap exhaustive_matcher --database_path /output/work/video-d51f944679c8f91f/03-matches/database.db --SiftMatching.use_gpu 0 --SiftMatching.num_threads 2 --SiftMatching.max_num_matches 4096 --ExhaustiveMatching.block_size 24
+2026-12-27 18:41:48,780 INFO 61 pares com pelo menos 15 correspondências verificadas.
+2026-12-27 18:41:48,780 INFO [3/7] Tempo da etapa: 30.2 s.
+2026-12-27 18:41:48,782 INFO [4/7] Reconstruir modelo esparso.
+2026-12-27 18:41:48,782 INFO colmap mapper --database_path /output/work/video-d51f944679c8f91f/03-matches/database.db --image_path /output/work/video-d51f944679c8f91f/01-frames --output_path /output/work/video-d51f944679c8f91f/04-sparse --Mapper.num_threads 2 --Mapper.min_model_size 5 --Mapper.max_num_models 5
+2026-12-27 18:41:50,823 INFO Modelo 0 selecionado com 8/24 câmeras e 561 pontos esparsos.
+2026-12-27 18:41:50,824 INFO [4/7] Tempo da etapa: 2.0 s.
+2026-12-27 18:41:50,825 INFO [5/7] Corrigir distorção das imagens.
+2026-12-27 18:41:50,825 INFO colmap image_undistorter --image_path /output/work/video-d51f944679c8f91f/01-frames --input_path /output/work/video-d51f944679c8f91f/04-sparse/selected --output_path /output/work/video-d51f944679c8f91f/05-undistorted --output_type COLMAP --max_image_size 1280
+2026-12-27 18:41:52,435 INFO [5/7] Tempo da etapa: 1.6 s.
+2026-12-27 18:41:52,435 INFO [6/7] Converter modelo para OpenMVS.
+2026-12-27 18:41:52,435 INFO InterfaceCOLMAP --input-file /output/work/video-d51f944679c8f91f/05-undistorted --output-file /output/work/video-d51f944679c8f91f/06-scene/scene.mvs --working-folder /output/work/video-d51f944679c8f91f/06-scene --image-folder /output/work/video-d51f944679c8f91f/05-undistorted/images --max-threads 2
+2026-12-27 18:41:52,702 INFO [6/7] Tempo da etapa: 0.3 s.
+2026-12-27 18:41:52,703 INFO [7/7] Densificar e estimar cores.
+2026-12-27 18:41:52,704 INFO DensifyPointCloud --input-file /output/work/video-d51f944679c8f91f/07-dense/scene.mvs --output-file /output/work/video-d51f944679c8f91f/07-dense/dense.mvs --working-folder /output/work/video-d51f944679c8f91f/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+2026-12-27 18:42:24,018 INFO [7/7] Tempo da etapa: 31.3 s.
+2026-12-27 18:42:24,021 INFO Nuvem densa colorida: /output/video-d51f944679c8f91f.ply (44740 vértices).
+2026-12-27 18:42:24,022 INFO Tempo total desta execução: 122.3 s.
+2026-12-27 18:42:24,938 INFO Entrada: /input/video.mp4. Intermediários: /output/work/video-d51f944679c8f91f.
+2026-12-27 18:42:25,359 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 18:42:25,411 INFO [1/7] Extrair e filtrar imagens. Checkpoint recuperado.
+2026-12-27 18:42:25,414 INFO [2/7] Extrair SIFT em CPU. Checkpoint recuperado.
+2026-12-27 18:42:25,417 INFO 61 pares com pelo menos 15 correspondências verificadas.
+2026-12-27 18:42:25,418 INFO [3/7] Encontrar correspondências. Checkpoint recuperado.
+2026-12-27 18:42:25,418 INFO [4/7] Reconstruir modelo esparso. Checkpoint recuperado.
+2026-12-27 18:42:25,444 INFO [5/7] Corrigir distorção das imagens. Checkpoint recuperado.
+2026-12-27 18:42:25,446 INFO [6/7] Converter modelo para OpenMVS. Checkpoint recuperado.
+2026-12-27 18:42:25,447 INFO [7/7] Densificar e estimar cores. Checkpoint recuperado.
+2026-12-27 18:42:25,450 INFO Nuvem densa colorida: /output/video-d51f944679c8f91f.ply (44740 vértices).
+2026-12-27 18:42:25,450 INFO Tempo total desta execução: 0.5 s.

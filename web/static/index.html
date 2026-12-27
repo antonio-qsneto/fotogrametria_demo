@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Fotogrametria · Estação 3D</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="importmap">{"imports":{"three":"/static/vendor/three.module.js"}}</script>
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M5 15v5h14v-5"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9Zm0 18v-9m-8-4.5 8 4.5 8-4.5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 16v4h14v-4"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M8 3v6m8 0v6m-5 0v6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M6 6h12v12H6z"/></symbol>
+  </svg>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Fotogrametria, início"><span class="brand-icon"><svg><use href="#i-cube"/></svg></span><span>FOTOGRAMETRIA <small> / ESTAÇÃO 3D</small></span></a>
+    <div class="system-info"><span><i></i><span id="connection">Sistema local</span></span><button class="button quiet" id="system-open" type="button" aria-haspopup="dialog">Sistema</button></div>
+  </header>
+
+  <main>
+    <div class="page-heading">
+      <div><p class="eyebrow">ESPAÇO DE TRABALHO</p><h1>Reconstrução 3D</h1></div>
+      <div class="heading-actions">
+        <button class="button secondary" id="setup-jump"><svg><use href="#i-upload"/></svg> Novo vídeo</button>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <aside class="setup panel" id="setup" aria-label="Configuração da reconstrução" tabindex="-1">
+        <div class="panel-header"><svg><use href="#i-sliders"/></svg><h2>Processamento</h2></div>
+        <form id="settings">
+          <section class="setup-section">
+            <h3>Vídeo de entrada</h3>
+            <input id="video-file" type="file" accept=".mp4,video/mp4" hidden>
+            <button type="button" id="dropzone" class="dropzone">
+              <svg><use href="#i-upload"/></svg><span>Arraste um vídeo aqui</span><small>ou clique para selecionar · MP4</small>
+            </button>
+            <div id="video-preview" class="video-preview" hidden>
+              <video id="video" controls playsinline preload="metadata"></video>
+              <div><span id="video-name"></span><button type="button" class="button quiet mini" id="replace-video">Trocar</button></div>
+            </div>
+            <p id="upload-status" class="form-note" aria-live="polite" hidden></p>
+          </section>
+          <section class="setup-section">
+            <h3>Perfil</h3>
+            <div class="segments" id="presets" aria-label="Perfil de qualidade">
+              <button type="button" data-preset="fast">Rápido</button>
+              <button type="button" data-preset="balanced" aria-pressed="true">Equilibrado</button>
+              <button type="button" data-preset="quality">Alta qual.</button>
+            </div>
+          </section>
+          <section class="setup-section settings-params">
+            <h3>Parâmetros</h3>
+            <div class="fields">
+              <label>Captura <small>FPS</small><input name="fps" type="number" min="0.1" max="30" step="any" required value="2"></label>
+              <label>Resolução <small>PX</small><input name="resolution" type="number" min="320" max="1280" required value="1280"></label>
+              <label>Threads<input name="threads" type="number" min="1" max="2" required value="2"></label>
+              <label>Limite SIFT<input name="features" type="number" min="256" max="8192" required value="4096"></label>
+            </div>
+            <details class="advanced">
+              <summary>Densificação avançada</summary>
+              <div class="fields">
+                <label>Resolução densa<input name="dense_size" type="number" min="320" max="1280" required value="640"></label>
+                <label>Nível<input name="dense_level" type="number" min="0" max="3" required value="1"></label>
+                <label>Vistas vizinhas<input name="dense_views" type="number" min="2" max="12" required value="4"></label>
+                <label>Vistas na fusão<input name="fuse_views" type="number" min="2" max="5" required value="2"></label>
+                <label>Iter. geométricas<input name="geometric_iters" type="number" min="0" max="4" required value="1"></label>
+              </div>
+            </details>
+            <label class="field-inline">Formato de saída<select name="output_format"><option value="ply">PLY · binário</option><option value="xyz">XYZ RGB · texto</option></select></label>
+          </section>
+          <div class="setup-actions">
+            <button class="button primary" type="submit" id="start" disabled><svg><use href="#i-play"/></svg> Iniciar reconstrução</button>
+            <button class="button danger" type="button" id="cancel" hidden><svg><use href="#i-stop"/></svg> Cancelar</button>
+            <button class="button secondary" type="button" id="resume" hidden>Retomar processamento</button>
+          </div>
+        </form>
+      </aside>
+
+      <div class="results-area">
+        <section class="viewer panel" id="viewer" aria-label="Visualizador 3D" tabindex="-1">
+          <div class="panel-header viewer-header">
+            <svg><use href="#i-cube"/></svg><h2>Nuvem de pontos</h2>
+            <span class="viewer-kind" id="viewer-kind">PLY · RGB</span>
+            <div class="toolbar">
+              <button class="button icon" id="center" aria-label="Centralizar vista" title="Centralizar vista"><svg><use href="#i-target"/></svg></button>
+              <button class="button icon" id="fullscreen" aria-label="Tela cheia" title="Tela cheia"><svg><use href="#i-full"/></svg></button>
+              <a class="button secondary download" id="download" aria-disabled="true"><svg><use href="#i-download"/></svg><span>Baixar PLY</span></a>
+              <label class="sr-only" for="download-format">Formato do download</label><select id="download-format" aria-label="Formato do download"><option value="ply">PLY</option><option value="xyz">XYZ RGB</option></select>
+            </div>
+          </div>
+          <div class="viewer-body">
+            <div class="viewport" id="viewport" aria-label="Nuvem de pontos interativa">
+              <div class="canvas-host" id="canvas-host"></div>
+              <div class="viewport-overlay top"><span><i></i><span id="scene-name">Nenhuma reconstrução</span></span><span id="camera-label">PERSPECTIVA</span></div>
+              <div class="viewport-message" id="viewport-message">Carregando reconstruções…</div>
+              <div class="viewport-overlay bottom"><span id="visible-points">— pontos</span><span>Arrastar para girar · Roda para zoom</span></div>
+            </div>
+            <aside class="viewer-controls" aria-label="Ajustes de visualização">
+              <h3>Visualização</h3>
+              <label>Colorização<select id="color-mode">
+                <option value="rgb">RGB original</option><option value="mono">Monocromático</option>
+                <option value="height">Mapa por altura</option><option value="density">Mapa por densidade</option><option value="depth">Mapa por profundidade</option>
+              </select></label>
+              <div class="range-control">
+                <label class="range-label" for="point-size"><span>Tamanho</span><output id="size-value">2.0 px</output></label>
+                <input id="point-size" type="range" min="1" max="8" step="0.25" value="2">
+              </div>
+              <div class="range-control">
+                <label class="range-label" for="opacity"><span>Opacidade</span><output id="opacity-value">100%</output></label>
+                <input id="opacity" type="range" min="10" max="100" value="100">
+              </div>
+              <div class="range-control">
+                <label class="range-label" for="point-count"><span>Pontos</span><output id="count-value">100%</output></label>
+                <input id="point-count" type="range" min="5" max="100" value="100">
+              </div>
+              <div class="control-separator"></div>
+              <label>Projeção<select id="projection"><option value="perspective">Perspectiva</option><option value="orthographic">Ortográfica</option></select></label>
+              <div class="view-toggles">
+                <label><input id="grid" type="checkbox" checked> Grade</label>
+                <label><input id="axes" type="checkbox" checked> Eixos</label>
+                <label><input id="rotation" type="checkbox"> Girar</label>
+                <label class="color-field">Fundo <input id="background" type="color" value="#0c0f12"></label>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="metrics panel" aria-label="Métricas da reconstrução">
+          <div><span>Quadros extraídos</span><strong id="metric-frames">—</strong></div>
+          <div><span>Câmeras registradas</span><strong id="metric-registered">—</strong></div>
+          <div><span>Taxa de registro</span><strong id="metric-rate">—</strong></div>
+          <div class="point-metric"><span>Pontos densos</span><strong id="metric-points">—</strong></div>
+          <div><span>Tempo de processamento</span><strong id="metric-time">—</strong></div>
+        </section>
+
+        <section class="activity panel">
+          <div class="panel-header"><svg><use href="#i-activity"/></svg><h2>Atividade</h2><span class="state" id="state">Em espera</span></div>
+          <div class="activity-body">
+            <label id="job-label" hidden>Trabalho<select id="job-select"></select></label>
+            <div class="activity-line"><span id="phase">Pronto para processar</span><time id="elapsed">00:00</time></div>
+            <progress id="progress" value="0" max="100" aria-label="Progresso da reconstrução"></progress>
+            <ol class="steps" id="steps" aria-label="Etapas do pipeline">
+              <li>Quadros</li><li>SIFT</li><li>Pares</li><li>Esparsa</li><li>Correção</li><li>Conversão</li><li>Densa</li>
+            </ol>
+            <p class="error" id="job-error" hidden></p>
+            <details id="logs" class="logs"><summary>Logs do processamento</summary><a id="download-log">Baixar log</a><pre id="log-content"></pre></details>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer class="credits">Desenvolvido por <a href="mailto:prof.antonioqsneto@gmail.com">Antonio Neto</a><span> · prof.antonioqsneto@gmail.com</span></footer>
+  </main>
+  <dialog id="system-dialog" class="system-dialog" aria-labelledby="system-title">
+    <form method="dialog" class="panel-header">
+      <h2 id="system-title">Sistema e requisitos</h2>
+      <button class="button quiet" type="submit">Fechar</button>
+    </form>
+    <div class="system-body">
+      <dl>
+        <dt>Sistema do navegador</dt><dd id="browser-os">Verificando…</dd>
+        <dt>Renderização 3D</dt><dd id="browser-gpu">Verificando…</dd>
+        <dt>Ambiente de processamento</dt><dd id="engine-os">Verificando…</dd>
+        <dt>CPU disponível</dt><dd id="engine-cpu">—</dd>
+        <dt>Memória disponível</dt><dd id="engine-memory">—</dd>
+        <dt>Espaço em output</dt><dd id="engine-disk">—</dd>
+      </dl>
+      <p id="system-status" class="form-note" aria-live="polite"></p>
+    </div>
+  </dialog>
+</body>
+</html>

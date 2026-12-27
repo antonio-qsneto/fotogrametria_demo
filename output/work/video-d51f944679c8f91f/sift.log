@@ -1,0 +1,151 @@
+colmap feature_extractor --database_path /output/work/video-d51f944679c8f91f/02-sift/database.db --image_path /output/work/video-d51f944679c8f91f/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+
+==============================================================================
+Feature extraction
+==============================================================================
+
+Processed file [1/24]
+  Name:            frame_000000015.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        973
+Processed file [2/24]
+  Name:            frame_000000000.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        979
+Processed file [3/24]
+  Name:            frame_000000045.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        541
+Processed file [4/24]
+  Name:            frame_000000030.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        817
+Processed file [5/24]
+  Name:            frame_000000075.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        310
+Processed file [6/24]
+  Name:            frame_000000060.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        379
+Processed file [7/24]
+  Name:            frame_000000090.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        378
+Processed file [8/24]
+  Name:            frame_000000105.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        477
+Processed file [9/24]
+  Name:            frame_000000120.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        476
+Processed file [10/24]
+  Name:            frame_000000135.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        479
+Processed file [11/24]
+  Name:            frame_000000150.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        458
+Processed file [12/24]
+  Name:            frame_000000180.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        931
+Processed file [13/24]
+  Name:            frame_000000165.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        346
+Processed file [14/24]
+  Name:            frame_000000195.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        907
+Processed file [15/24]
+  Name:            frame_000000210.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        841
+Processed file [16/24]
+  Name:            frame_000000225.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        522
+Processed file [17/24]
+  Name:            frame_000000240.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        367
+Processed file [18/24]
+  Name:            frame_000000255.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        328
+Processed file [19/24]
+  Name:            frame_000000285.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        628
+Processed file [20/24]
+  Name:            frame_000000270.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        579
+Processed file [21/24]
+  Name:            frame_000000300.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        618
+Processed file [22/24]
+  Name:            frame_000000315.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        634
+Processed file [23/24]
+  Name:            frame_000000345.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        461
+Processed file [24/24]
+  Name:            frame_000000330.jpg
+  Dimensions:      720 x 1280
+  Camera:          #1 - SIMPLE_RADIAL
+  Focal Length:    1536.00px
+  Features:        588
+Elapsed time: 0.862 [minutes]

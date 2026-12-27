@@ -1,0 +1,30 @@
+2026-12-27 18:38:13,226 INFO Entrada: /input/video.mp4. Intermediários: /output/work/video-164ae48dd094910d.
+2026-12-27 18:38:13,966 INFO CLI verificada para COLMAP 3.8 e OpenMVS CPU. OpenCV 4.11.0.
+2026-12-27 18:38:13,968 INFO [1/7] Extrair e filtrar imagens.
+2026-12-27 18:38:13,995 INFO Vídeo a 29.97 fps. Amostragem prevista de 2.00 fps.
+2026-12-27 18:38:16,272 INFO 20 candidatos avaliados, 20 quadros aceitos.
+2026-12-27 18:38:16,757 INFO 24 quadros aceitos de 24. Descartados 0 por borrão e 0 por similaridade.
+2026-12-27 18:38:16,830 INFO [1/7] Tempo da etapa: 2.9 s.
+2026-12-27 18:38:16,831 INFO [2/7] Extrair SIFT em CPU.
+2026-12-27 18:38:16,832 INFO colmap feature_extractor --database_path /output/work/video-164ae48dd094910d/02-sift/database.db --image_path /output/work/video-164ae48dd094910d/01-frames --ImageReader.single_camera 1 --ImageReader.camera_model SIMPLE_RADIAL --SiftExtraction.use_gpu 0 --SiftExtraction.num_threads 2 --SiftExtraction.max_image_size 1280 --SiftExtraction.max_num_features 4096
+2026-12-27 18:38:46,801 INFO [2/7] Tempo da etapa: 30.0 s.
+2026-12-27 18:38:46,801 INFO [3/7] Encontrar correspondências.
+2026-12-27 18:38:46,813 INFO Modo de correspondência: exhaustive.
+2026-12-27 18:38:46,813 INFO colmap exhaustive_matcher --database_path /output/work/video-164ae48dd094910d/03-matches/database.db --SiftMatching.use_gpu 0 --SiftMatching.num_threads 2 --SiftMatching.max_num_matches 4096 --ExhaustiveMatching.block_size 24
+2026-12-27 18:39:08,851 INFO 61 pares com pelo menos 15 correspondências verificadas.
+2026-12-27 18:39:08,853 INFO [3/7] Tempo da etapa: 22.1 s.
+2026-12-27 18:39:08,855 INFO [4/7] Reconstruir modelo esparso.
+2026-12-27 18:39:08,855 INFO colmap mapper --database_path /output/work/video-164ae48dd094910d/03-matches/database.db --image_path /output/work/video-164ae48dd094910d/01-frames --output_path /output/work/video-164ae48dd094910d/04-sparse --Mapper.num_threads 2 --Mapper.min_model_size 5 --Mapper.max_num_models 5
+2026-12-27 18:39:11,638 INFO Modelo 0 selecionado com 8/24 câmeras e 565 pontos esparsos.
+2026-12-27 18:39:11,638 INFO [4/7] Tempo da etapa: 2.8 s.
+2026-12-27 18:39:11,638 INFO [5/7] Corrigir distorção das imagens.
+2026-12-27 18:39:11,638 INFO colmap image_undistorter --image_path /output/work/video-164ae48dd094910d/01-frames --input_path /output/work/video-164ae48dd094910d/04-sparse/selected --output_path /output/work/video-164ae48dd094910d/05-undistorted --output_type COLMAP --max_image_size 1280
+2026-12-27 18:39:13,496 INFO [5/7] Tempo da etapa: 1.9 s.
+2026-12-27 18:39:13,497 INFO [6/7] Converter modelo para OpenMVS.
+2026-12-27 18:39:13,497 INFO InterfaceCOLMAP --input-file /output/work/video-164ae48dd094910d/05-undistorted --output-file /output/work/video-164ae48dd094910d/06-scene/scene.mvs --working-folder /output/work/video-164ae48dd094910d/06-scene --image-folder /output/work/video-164ae48dd094910d/05-undistorted/images --max-threads 2
+2026-12-27 18:39:13,689 INFO [6/7] Tempo da etapa: 0.2 s.
+2026-12-27 18:39:13,689 INFO [7/7] Densificar e estimar cores.
+2026-12-27 18:39:13,689 INFO DensifyPointCloud --input-file /output/work/video-164ae48dd094910d/07-dense/scene.mvs --output-file /output/work/video-164ae48dd094910d/07-dense/dense.mvs --working-folder /output/work/video-164ae48dd094910d/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+2026-12-27 18:40:12,323 INFO [7/7] Tempo da etapa: 58.6 s.
+2026-12-27 18:40:12,329 INFO Nuvem densa colorida: /output/video-164ae48dd094910d.ply (47255 vértices).
+2026-12-27 18:40:12,329 INFO Tempo total desta execução: 119.1 s.

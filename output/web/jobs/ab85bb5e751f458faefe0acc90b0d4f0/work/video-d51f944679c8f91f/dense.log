@@ -1,0 +1,37 @@
+DensifyPointCloud --input-file /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/07-dense/scene.mvs --output-file /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/07-dense/dense.mvs --working-folder /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+19:19:40 [App     ] OpenMVS x64 v2.3.0
+19:19:40 [App     ] Build date: Dec 27 2026, 18:05:13
+19:19:40 [App     ] CPU: Intel(R) Celeron(R) 6305 @ 1.80GHz (2 cores)
+19:19:40 [App     ] RAM: 7.48GB Physical Memory 8.80GB Virtual Memory
+19:19:40 [App     ] OS: Linux 7.3.9-1-MANJARO (x86_64)
+19:19:40 [App     ] Disk: 183.38GB (223.79GB) space
+19:19:40 [App     ] SSE & AVX compatible CPU & OS detected
+19:19:40 [App     ] Command line: DensifyPointCloud --input-file /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/07-dense/scene.mvs --output-file /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/07-dense/dense.mvs --working-folder /output/web/jobs/ab85bb5e751f458faefe0acc90b0d4f0/work/video-d51f944679c8f91f/07-dense --archive-type 2 --max-threads 2 --resolution-level 1 --max-resolution 640 --min-resolution 320 --number-views 4 --number-views-fuse 2 --geometric-iters 1 --estimate-colors 2 --estimate-normals 0 --remove-dmaps 1
+19:19:40 [App     ] Camera model loaded: platform 0; camera  0; f 2.225x2.225; poses 8
+19:19:40 [App     ] Scene loaded from interface format (3ms):
+	8 images (8 calibrated) with a total of 6.92 MPixels (0.86 MPixels/image)
+	559 points, 0 vertices, 0 faces
+19:19:40 [App     ] The camera directions mean is unbalanced; the scene will be considered unbounded (no ROI)
+19:19:40 [App     ] Point-cloud composed of 559 points with:
+ - visibility info (2420 views - 4.33 views/point):
+	        0 points with 1- views (0.00%)
+	        9 points with 2  views (1.61%)
+	      192 points with 3  views (34.35%)
+	      358 points with 4+ views (64.04%)
+	2 min / 4.32916 mean (1.46359 std) / 9 max
+19:19:41 [App     ] Preparing images for dense reconstruction completed: 8 images (56ms)
+19:19:41 [App     ] Selecting images for dense reconstruction completed: 8 images (0ms)
+Estimated depth-maps 1 (12.50%, 3s, ETA 25s)...Estimated depth-maps 2 (25.00%, 6s, ETA 20s)...Estimated depth-maps 3 (37.50%, 9s, ETA 15s)...Estimated depth-maps 4 (50.00%, 10s, ETA 10s)...Estimated depth-maps 5 (62.50%, 13s, ETA 8s)... Estimated depth-maps 6 (75.00%, 15s, ETA 5s)...Estimated depth-maps 7 (87.50%, 18s, ETA 2s)...Estimated depth-maps 8 (100.00%, 21s, ETA 0ms)...Estimated depth-maps 8 (100%, 21s988ms)          
+Geometric-consistent estimated depth-maps 1 (12.50%, 926ms, ETA 6s)...Geometric-consistent estimated depth-maps 2 (25.00%, 1s, ETA 5s)...   Geometric-consistent estimated depth-maps 3 (37.50%, 2s, ETA 3s)...Geometric-consistent estimated depth-maps 4 (50.00%, 2s, ETA 2s)...Geometric-consistent estimated depth-maps 5 (62.50%, 3s, ETA 1s)...Geometric-consistent estimated depth-maps 6 (75.00%, 3s, ETA 1s)...Geometric-consistent estimated depth-maps 7 (87.50%, 5s, ETA 748ms)...Geometric-consistent estimated depth-maps 8 (100.00%, 6s, ETA 0ms)... Geometric-consistent estimated depth-maps 8 (100%, 6s502ms)          
+Filtered depth-maps 1 (12.50%, 406ms, ETA 2s)...Filtered depth-maps 8 (100%, 505ms)             
+Fused depth-maps 1 (12.50%, 105ms, ETA 735ms)...Fused depth-maps 8 (100%, 118ms)                
+19:20:10 [App     ] Depth-maps fused and filtered: 8 depth-maps, 201297 depths, 46329 points (23%%) (190ms)
+19:20:10 [App     ] Densifying point-cloud completed: 46329 points (29s269ms)
+19:20:10 [App     ] Point-cloud 'dense.ply' saved: 46329 points (12ms)
+19:20:10 [App     ] Scene saved (221ms):
+	8 images (8 calibrated)
+	46329 points, 0 vertices, 0 faces
+19:20:10 [App     ] MEMORYINFO: {
+19:20:10 [App     ] 	VmPeak:	  575008 kB
+19:20:10 [App     ] 	VmSize:	  560312 kB
+19:20:10 [App     ] } ENDINFO
